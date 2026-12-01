@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Termos e condições de participação · Capital Upgrade Campinas</title>
+<meta name="description" content="Termos e condições de participação em eventos e programas da Capital Upgrade Campinas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F5F3;--ink:#0A0D0B;--text:#313531;--muted:#6B716B;--line:#DDE2DD;--card:#FFFFFF;--green:#62CC74;--dark:#0F1411}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Montserrat,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:15px;line-height:1.6}
+a{color:inherit}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding:0 24px}
+
+/* Header */
+.topo{position:sticky;top:16px;z-index:50;padding:0 24px}
+.topo-in{max-width:1200px;margin:0 auto;background:var(--dark);border-radius:16px;display:flex;align-items:center;gap:28px;padding:12px 14px 12px 22px;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.topo img{height:30px;width:auto;display:block}
+.topo nav{display:flex;gap:22px;margin-left:auto}
+.topo nav a{color:#fff;text-decoration:none;font-size:13px;font-weight:500;opacity:.88}
+.topo nav a:hover{opacity:1}
+.btn{display:inline-block;background:var(--green);color:var(--ink);font-weight:600;font-size:12px;padding:10px 16px;border-radius:999px;text-decoration:none;white-space:nowrap}
+
+/* Hero */
+.hero{padding:80px 0 36px}
+.crumb{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--text)}
+.crumb::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px rgba(98,204,116,.25)}
+h1{font-family:"Tusker 46","Tusker 56",Oswald,Impact,sans-serif;font-weight:600;text-transform:uppercase;color:var(--ink);font-size:56px;line-height:1.06;letter-spacing:-.015em;margin:14px 0 10px;max-width:860px}
+.sub{color:var(--muted);font-size:14px;margin:0}
+
+/* Revisão */
+.revisao{max-width:860px;background:#FFF4F4;border:1px solid #F5C9C9;border-radius:14px;padding:16px 18px;margin:0 0 24px;font-size:14px;display:flex;gap:14px;align-items:flex-start;justify-content:space-between;flex-wrap:wrap}
+.revisao strong{color:#9B1C1C}
+.revisao button{font:inherit;font-size:12px;font-weight:600;border:1px solid #E8A9A9;background:#fff;border-radius:999px;padding:7px 12px;cursor:pointer}
+p.nota{background:#FFF4F4;border-left:3px solid #E07070;border-radius:8px;padding:12px 14px;font-size:14px!important}
+mark.confirmar{background:#FFD9D9;color:inherit;padding:0 2px;border-radius:3px}
+body.limpo .nota{display:none}
+body.limpo mark.confirmar{background:none;padding:0}
+body.limpo .revisao{display:none}
+
+/* Índice */
+.indice{max-width:860px;background:var(--card);border-radius:16px;padding:26px 28px;margin-bottom:40px}
+.indice .rot{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted);margin-bottom:8px}
+.indice .rot::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green)}
+.indice a{display:block;text-decoration:none;padding:3px 0}
+.toc-parte{font-weight:700;color:var(--ink);font-size:13px;text-transform:uppercase;margin-top:12px}
+.toc-cap{font-size:13px;text-transform:uppercase;padding-left:14px!important;color:var(--text)}
+.indice a:hover{color:#2F8F43}
+
+/* Conteúdo */
+.termo{max-width:860px;padding-bottom:80px}
+.termo p{font-size:16px;line-height:1.7;margin:0 0 16px}
+.termo h2{font-family:"Tusker 46","Tusker 56",Oswald,Impact,sans-serif;font-weight:600;text-transform:uppercase;color:var(--ink);font-size:36px;line-height:1.05;margin:56px 0 18px;padding-top:24px;border-top:1px solid var(--line)}
+.termo h3{font-family:"Tusker 46","Tusker 56",Oswald,Impact,sans-serif;font-weight:600;text-transform:uppercase;color:var(--ink);font-size:24px;line-height:1.1;margin:40px 0 14px}
+.termo h4{font-size:16px;font-weight:700;color:var(--ink);margin:26px 0 10px}
+.termo ul{margin:0 0 16px;padding-left:22px}
+.termo li{font-size:16px;line-height:1.7;margin-bottom:6px}
+.termo strong{color:var(--ink)}
+.tabela{overflow-x:auto;margin:6px 0 20px}
+.tabela table{border-collapse:collapse;width:100%;max-width:520px;background:var(--card);border-radius:12px;overflow:hidden;font-size:15px}
+.tabela th{background:var(--dark);color:#fff;text-align:left;font-weight:600;padding:10px 14px}
+.tabela td{padding:10px 14px;border-top:1px solid var(--line)}
+
+/* Rodapé */
+footer{border-top:1px solid var(--line);padding:56px 0 28px}
+.rod{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:32px}
+.rod h5{font-size:12px;color:var(--muted);font-weight:500;margin:0 0 12px}
+.rod a,.rod p{display:block;font-size:13px;text-decoration:none;margin:0 0 8px;color:var(--text)}
+.rod img{height:46px;width:auto;margin-bottom:14px}
+.rod .tag{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:#2F8F43;margin-bottom:6px}
+.base{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:36px;padding-top:18px;font-size:12px;color:var(--muted)}
+.base a{color:var(--muted);text-decoration:none;margin-left:18px}
+.wpp{position:fixed;right:20px;bottom:20px;width:52px;height:52px;border-radius:50%;background:var(--green);display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.18);z-index:60}
+.topo-btn{position:fixed;right:84px;bottom:28px;width:36px;height:36px;border-radius:50%;background:var(--dark);color:#fff;display:grid;place-items:center;text-decoration:none;font-size:16px;z-index:60}
+
+@media (max-width:900px){
+  .topo nav{display:none}
+  .topo-in{justify-content:space-between}
+  h1{font-size:40px}
+  .termo h2{font-size:30px}
+  .termo h3{font-size:22px}
+  .rod{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .wrap{padding:0 16px}.topo{padding:0 12px;top:10px}
+  .hero{padding:48px 0 24px}
+  h1{font-size:34px}
+  .indice{padding:20px 18px}
+  .termo p,.termo li{font-size:15px}
+  .rod{grid-template-columns:1fr}
+  .base a{margin:0 14px 0 0}
+}
+</style>
+</head>
+<body>
+
+<header class="topo">
+  <div class="topo-in">
+    <a href="https://caupcampinas.com.br/" aria-label="Capital Upgrade Campinas"><img src="https://capitalupgrade.com.br/wp-content/uploads/2026/11/brand-caup-logo-branco-1-scaled.png" alt="Capital Upgrade"></a>
+    <nav>
+      <a href="https://caupcampinas.com.br/">Início</a>
+      <a href="#capitulo-14-ambicao-em-negocios">Ambição</a>
+      <a href="#capitulo-15-mentoria-gestao-aplicada-mga">MGA</a>
+      <a href="#capitulo-16-cursos-de-imersao-gestao-inteligente-gi-e-gestao-do-cresci">GI e GC</a>
+      <a href="#capitulo-17-ela-lidera">Ela Lidera</a>
+    </nav>
+    <a class="btn" href="https://wa.me/5519999817138" target="_blank" rel="noopener">Solicitar conversa</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="crumb">Termos e condições</div>
+    <h1>Termos e condições de participação em eventos e programas</h1>
+    <p class="sub">Capital Upgrade Campinas</p>
+  </section>
+
+  <div class="revisao" id="revisao">
+    <div><strong>Versão para revisão.</strong> 41 pontos destacados em vermelho ainda precisam ser confirmados antes de publicar. Remova este aviso e os destaques na versão final.</div>
+    <button type="button" onclick="document.body.classList.toggle('limpo')">Ver sem destaques</button>
+  </div>
+
+  <nav class="indice" aria-label="Índice">
+    <div class="rot">Índice</div>
+    <a class="toc-parte" href="#parte-i-disposicoes-gerais">PARTE I – DISPOSIÇÕES GERAIS</a><a class="toc-cap" href="#capitulo-1-preambulo-e-definicoes">CAPÍTULO 1 – PREÂMBULO E DEFINIÇÕES</a><a class="toc-cap" href="#capitulo-2-missao-e-produtos-regulamentados">CAPÍTULO 2 – MISSÃO E PRODUTOS REGULAMENTADOS</a><a class="toc-cap" href="#capitulo-3-inscricao-valor-e-condicoes-de-pagamento">CAPÍTULO 3 – INSCRIÇÃO, VALOR E CONDIÇÕES DE PAGAMENTO</a><a class="toc-cap" href="#capitulo-4-obrigacoes-da-capital-upgrade-campinas">CAPÍTULO 4 – OBRIGAÇÕES DA CAPITAL UPGRADE CAMPINAS</a><a class="toc-cap" href="#capitulo-5-obrigacoes-do-participante-e-do-responsavel-financeiro">CAPÍTULO 5 – OBRIGAÇÕES DO PARTICIPANTE E DO RESPONSÁVEL FINANCEIRO</a><a class="toc-cap" href="#capitulo-6-confidencialidade-e-sigilo">CAPÍTULO 6 – CONFIDENCIALIDADE E SIGILO</a><a class="toc-cap" href="#capitulo-7-propriedade-intelectual-e-uso-de-imagem-e-voz">CAPÍTULO 7 – PROPRIEDADE INTELECTUAL E USO DE IMAGEM E VOZ</a><a class="toc-cap" href="#capitulo-8-protecao-de-dados-pessoais">CAPÍTULO 8 – PROTEÇÃO DE DADOS PESSOAIS</a><a class="toc-cap" href="#capitulo-9-regime-geral-de-cancelamento-rescisao-e-reembolso">CAPÍTULO 9 – REGIME GERAL DE CANCELAMENTO, RESCISÃO E REEMBOLSO</a><a class="toc-cap" href="#capitulo-10-inadimplemento-mora-e-reajuste">CAPÍTULO 10 – INADIMPLEMENTO, MORA E REAJUSTE</a><a class="toc-cap" href="#capitulo-11-nao-aliciamento">CAPÍTULO 11 – NÃO ALICIAMENTO</a><a class="toc-cap" href="#capitulo-12-penalidades-gerais">CAPÍTULO 12 – PENALIDADES GERAIS</a><a class="toc-cap" href="#capitulo-13-disposicoes-finais">CAPÍTULO 13 – DISPOSIÇÕES FINAIS</a><a class="toc-parte" href="#parte-ii-disposicoes-especificas-por-produto">PARTE II – DISPOSIÇÕES ESPECÍFICAS POR PRODUTO</a><a class="toc-cap" href="#capitulo-14-ambicao-em-negocios">CAPÍTULO 14 – AMBIÇÃO EM NEGÓCIOS</a><a class="toc-cap" href="#capitulo-15-mentoria-gestao-aplicada-mga">CAPÍTULO 15 – MENTORIA GESTÃO APLICADA (MGA)</a><a class="toc-cap" href="#capitulo-16-cursos-de-imersao-gestao-inteligente-gi-e-gestao-do-cresci">CAPÍTULO 16 – CURSOS DE IMERSÃO GESTÃO INTELIGENTE (GI) E GESTÃO DO CRESCIMENTO (GC)</a><a class="toc-cap" href="#capitulo-17-ela-lidera">CAPÍTULO 17 – ELA LIDERA</a><a class="toc-cap" href="#capitulo-18-deboras">CAPÍTULO 18 – DÉBORAS</a><a class="toc-cap" href="#aceite-final">ACEITE FINAL</a>
+  </nav>
+
+  <article class="termo">
+<p>LL RODRIGUES DO CARMO COMÉRCIO DE LIVROS YESHUA LTDA, nome fantasia CAPITAL UPGRADE CAMPINAS, pessoa jurídica de direito privado, inscrita no CNPJ sob o nº 29.716.403/0001-13, com sede na Rua Dom Francisco de Aquino Correia, nº 52, Vila Nova, CEP 13.073-038, Campinas/SP, doravante denominada “CAPITAL UPGRADE CAMPINAS” estabelece, por meio do presente instrumento, os Termos e Condições aplicáveis à participação nos eventos e programas por ela ofertados.</p>
+<p><mark class="confirmar"><strong>As Intervenientes Anuentes dispostas no Contrato figuram neste Termo para os efeitos das cláusulas 3.3, 8.1 e 8.4, sem que a sua intervenção amplie, restrinja ou altere as obrigações assumidas perante o RESPONSÁVEL FINANCEIRO e o PARTICIPANTE. [Confirmar se os contratos da Caup Campinas têm Intervenientes Anuentes; se não tiverem, excluir este parágrafo e as menções nas cláusulas 1.1.1, 3.3.1 e 8.1.]</strong></mark></p>
+<p>O presente documento está estruturado em duas partes: a Parte I reúne as disposições gerais aplicáveis a todos os produtos; a Parte II consolida as disposições específicas de cada produto.</p>
+<p>Regra de interpretação: em caso de conflito entre disposição geral (Parte I) e disposição específica (Parte II) relativa a determinado produto, prevalecerá a disposição específica, por força do princípio da especialidade.</p>
+<h2 id="parte-i-disposicoes-gerais">PARTE I – DISPOSIÇÕES GERAIS</h2>
+<p>As disposições desta Parte I aplicam-se a todos os produtos, eventos e programas ofertados pela CAPITAL UPGRADE CAMPINAS, ressalvadas as regras específicas de cada produto contidas na Parte II.</p>
+<h3 id="capitulo-1-preambulo-e-definicoes">CAPÍTULO 1 – PREÂMBULO E DEFINIÇÕES</h3>
+<h4 id="clausula-1-1-partes-e-figuras-contratuais">Cláusula 1.1 – Partes e figuras contratuais</h4>
+<p>Para os fins deste instrumento, adotam-se as seguintes definições:</p>
+<p>RESPONSÁVEL FINANCEIRO ou CONTRATANTE: pessoa física ou jurídica que realiza a inscrição, adquire o(s) ingresso(s) e assume a responsabilidade pelo pagamento.</p>
+<p>PARTICIPANTE: pessoa física indicada pelo RESPONSÁVEL FINANCEIRO ou CONTRATANTE que frequentará, presencialmente ou de forma remota, os eventos e programas promovidos pela CAPITAL UPGRADE CAMPINAS.</p>
+<p>RESPONSÁVEL SOLIDÁRIO: pessoa física que efetuou a compra via link de pagamento, a qual declara ter ciência de que, ao realizar o preenchimento com as suas informações, passa a responder solidariamente com o RESPONSÁVEL FINANCEIRO/CONTRATANTE pelo cumprimento das obrigações decorrentes da inscrição, nos termos dos artigos 264 e 265 do Código Civil. A solidariedade implica que, em caso de inadimplemento, tanto o RESPONSÁVEL FINANCEIRO quanto o PARTICIPANTE poderão ser acionados para o pagamento integral das obrigações assumidas, independentemente de benefício de ordem.</p>
+<p>1.1.1. As expressões CONTRATANTE, empregada no Contrato de Compra de Ingresso e nos demais instrumentos de contratação, e RESPONSÁVEL FINANCEIRO, empregada neste Termo, designam a mesma figura contratual. Onde este Termo se refira a “Contratadas”, entende-se a CAPITAL UPGRADE CAMPINAS e, quando for o caso, as <mark class="confirmar"><strong>Intervenientes Anuentes</strong></mark>.</p>
+<h4 id="clausula-1-2-coincidencia-de-figuras">Cláusula 1.2 – Coincidência de figuras</h4>
+<p>As figuras de RESPONSÁVEL FINANCEIRO e PARTICIPANTE poderão coincidir na mesma pessoa, na hipótese de a aquisição do ingresso ser realizada pelo próprio frequentador do evento.</p>
+<h4 id="clausula-1-3-aceite-e-adesao">Cláusula 1.3 – Aceite e adesão</h4>
+<p>Ao aceitar este Termo, o RESPONSÁVEL FINANCEIRO, CONTRATANTE e/ou PARTICIPANTE declara que leu, compreendeu e concorda com todas as condições aqui estabelecidas, sendo este instrumento parte integrante e indispensável da sua inscrição nos eventos e programas promovidos pela CAPITAL UPGRADE CAMPINAS.</p>
+<h3 id="capitulo-2-missao-e-produtos-regulamentados">CAPÍTULO 2 – MISSÃO E PRODUTOS REGULAMENTADOS</h3>
+<h4 id="clausula-2-1-missao-institucional">Cláusula 2.1 – Missão institucional</h4>
+<p>A CAPITAL UPGRADE CAMPINAS tem como missão catalisar a evolução do cenário empresarial brasileiro. Atua ao lado de empresários e empreendedores que buscam mais estrutura, resultado e impacto, oferecendo jornadas de aprendizado de alto impacto, com foco em gestão aplicada, execução e transformação real nos negócios.</p>
+<p>Para tornar isso possível, estrutura experiências imersivas e encontros de desenvolvimento empresarial que conectam conteúdo relevante, ferramentas práticas e networking qualificado. Nesse contexto, é responsável por regulamentar a participação dos inscritos, coordenar e operacionalizar os eventos e programas promovidos sob as marcas Ambição em Negócios, Mentoria Gestão Aplicada (MGA), Cursos de Imersão Gestão Inteligente (GI) e Gestão do Crescimento (GC), Ela Lidera, <mark class="confirmar"><strong>Déboras</strong></mark> e outras.</p>
+<p>Unindo experiência de mercado, conteúdo prático e uma abordagem orientada à execução, a CAPITAL UPGRADE CAMPINAS compartilha o compromisso de:</p>
+<ul>
+<li>Proporcionar experiências formativas de alto valor, com foco em negócios e gestão;</li>
+<li>Oferecer suporte, estrutura e organização durante toda a jornada do participante;</li>
+<li>Preservar a integridade dos conteúdos e a confidencialidade das informações compartilhadas;</li>
+<li>Assegurar o tratamento adequado dos dados pessoais, em conformidade com a legislação vigente;</li>
+<li>Estabelecer relações pautadas pela ética, profissionalismo e transparência.</li>
+</ul>
+<h4 id="clausula-2-2-produtos-regulamentados">Cláusula 2.2 – Produtos regulamentados</h4>
+<p>A CAPITAL UPGRADE CAMPINAS oferece programas presenciais e, em alguns casos, na modalidade gravada ou online, conforme programação divulgada previamente em seus canais oficiais. As descrições, escopo e pré-requisitos de cada produto estão detalhados no site oficial e integram estes Termos. A CAPITAL UPGRADE CAMPINAS reserva-se o direito de alterar, descontinuar ou lançar novos produtos a qualquer momento, conforme critérios próprios de estratégia, atualização de conteúdo e experiência do participante.</p>
+<p>Os principais produtos regulados por este Termo, cujas disposições específicas estão consolidadas na Parte II, são:</p>
+<ul>
+<li>Ambição em Negócios;</li>
+<li>Mentoria Gestão Aplicada – MGA;</li>
+<li>Curso de Imersão Gestão Inteligente – GI;</li>
+<li>Curso de Imersão Gestão do Crescimento – GC;</li>
+<li>Ela Lidera;</li>
+<li><mark class="confirmar"><strong>Déboras.</strong></mark></li>
+</ul>
+<p>A CAPITAL UPGRADE CAMPINAS é responsável pela estruturação logística (no caso de eventos presenciais), disponibilização da plataforma (no caso de eventos online), atendimento aos participantes, coordenação de cronograma e entrega dos serviços e conteúdos contratados, sendo também o canal oficial de comunicação, dúvidas e orientações antes, durante e após a execução dos programas.</p>
+<h3 id="capitulo-3-inscricao-valor-e-condicoes-de-pagamento">CAPÍTULO 3 – INSCRIÇÃO, VALOR E CONDIÇÕES DE PAGAMENTO</h3>
+<h4 id="clausula-3-1-regra-geral-de-fixacao-do-valor">Cláusula 3.1 – Regra geral de fixação do valor</h4>
+<p>A participação nos eventos e programas está condicionada à contraprestação pecuniária, cujos valores e condições são definidos conforme o produto escolhido, observando-se o seguinte:</p>
+<p>(i) quando houver Proposta Comercial específica (hipótese aplicável, por exemplo, <mark class="confirmar"><strong>ao Ambição em Negócios e à Mentoria Gestão Aplicada (MGA) [confirmar quais produtos da Caup Campinas são vendidos por Proposta Comercial]</strong></mark>), o valor total e as condições de pagamento serão aqueles estabelecidos na referida proposta, previamente enviada e aceita pelo RESPONSÁVEL FINANCEIRO/CONTRATANTE e/ou PARTICIPANTE;</p>
+<p>(ii) quando não houver Proposta Comercial específica, o valor do investimento será aquele informado nos canais oficiais de divulgação e venda da CAPITAL UPGRADE CAMPINAS (página do evento, plataformas de inscrição e congêneres) no momento da compra, podendo ser pago à vista ou de forma parcelada, conforme as opções disponibilizadas na página de pagamento.</p>
+<h4 id="clausula-3-2-efetivacao-da-inscricao-e-quitacao">Cláusula 3.2 – Efetivação da inscrição e quitação</h4>
+<p>A efetivação da inscrição observará o seguinte:</p>
+<p>(i) nos produtos com Proposta Comercial, a reserva da vaga se dá mediante o pagamento de valor de “Entrada” ou “Sinal”, seguindo-se o pagamento do remanescente conforme cronograma estipulado na Proposta;</p>
+<p>(ii) fica expressamente esclarecido que o pagamento identificado como “Entrada”, “Sinal” ou similar representa apenas fração do valor total do investimento, não equivalendo a sua quitação integral. A obrigação de pagamento somente será considerada cumprida após a quitação de todas as parcelas (entrada e remanescente) descritas na Proposta Comercial;</p>
+<p>(iii) os valores praticados no momento da compra já incluem todos os encargos fiscais aplicáveis e demais custos relacionados à prestação dos serviços contratados.</p>
+<h4 id="clausula-3-3-meios-de-pagamento">Cláusula 3.3 – Meios de pagamento</h4>
+<p>O pagamento pode ser realizado por diferentes meios, a depender da estrutura do evento e do canal de atendimento, incluindo: transferência bancária, depósito, PIX, cartão de crédito ou débito, boleto bancário, pagamento em espécie, cheque ou pela plataforma digital disponibilizada pela CAPITAL UPGRADE CAMPINAS.</p>
+<p>3.3.1. Para todos os efeitos de quitação, o pagamento poderá também ser realizado, à escolha da CAPITAL UPGRADE CAMPINAS, em conta de titularidade das <mark class="confirmar"><strong>Intervenientes Anuentes</strong></mark>, mediante transferência bancária, depósito, PIX ou boleto bancário emitido em nome de qualquer uma delas, produzindo o respectivo pagamento efeito de quitação plena perante a CAPITAL UPGRADE CAMPINAS, sem que isso configure novação, cessão de crédito ou alteração da parte credora original.</p>
+<h4 id="clausula-3-4-cartao-de-credito-recorrente">Cláusula 3.4 – Cartão de crédito recorrente</h4>
+<p>A CAPITAL UPGRADE CAMPINAS poderá disponibilizar a opção de pagamento via Cartão de Crédito com cobrança recorrente, modalidade que permite o parcelamento da contraprestação contratada sem comprometimento do limite total do cartão, desde que o titular esteja adimplente e o método seja aprovado pela operadora responsável.</p>
+<p>Essa forma de pagamento viabiliza a contratação com valores fixos mensais e cobrança automática, conforme o plano selecionado no momento da inscrição. A CAPITAL UPGRADE CAMPINAS, a seu exclusivo critério comercial, poderá aplicar valores diferenciados ou condições promocionais específicas para pagamentos realizados por meio desta modalidade.</p>
+<p>A utilização do Cartão de Crédito Recorrente está sujeita à análise e aprovação pela instituição financeira e/ou operadora do cartão, sendo de inteira responsabilidade do PARTICIPANTE assegurar a regularidade do meio de pagamento escolhido, bem como comunicar eventual necessidade de atualização de dados ou substituição do cartão.</p>
+<p>O inadimplemento de qualquer parcela acarretará a aplicação das penalidades previstas neste Termo, inclusive multa, juros, correção monetária e eventual restrição de acesso ao conteúdo contratado.</p>
+<h4 id="clausula-3-5-condicao-geral-de-acesso-ao-evento">Cláusula 3.5 – Condição geral de acesso ao evento</h4>
+<p>Ressalvadas as regras específicas de cada produto (Parte II), a fruição dos serviços contratados está condicionada ao adimplemento total da contraprestação pecuniária estipulada em até 15 (quinze) dias antes da data do evento. A ausência de comprovação de quitação até a data de início do evento poderá ensejar o impedimento de acesso sem direito a ressarcimento dos valores eventualmente pagos.</p>
+<h4 id="clausula-3-6-retencao-tributaria-e-compensacao">Cláusula 3.6 – Retenção tributária e compensação</h4>
+<p>Na hipótese de o RESPONSÁVEL FINANCEIRO/CONTRATANTE estar sujeito à obrigação legal de reter tributos na fonte sobre os valores devidos à CAPITAL UPGRADE CAMPINAS, em razão da natureza dos serviços contratados e do regime tributário a que estiver submetido, incumbe ao RESPONSÁVEL FINANCEIRO efetuar o recolhimento dos valores retidos diretamente ao órgão fazendário competente, nos prazos legais, independentemente de autorização da CAPITAL UPGRADE CAMPINAS.</p>
+<p>Os valores objeto de retenção na fonte não serão restituídos ou estornados diretamente pela CAPITAL UPGRADE CAMPINAS ao RESPONSÁVEL FINANCEIRO. A diferença entre o valor bruto contratado e o montante efetivamente recebido pela CAPITAL UPGRADE CAMPINAS, em decorrência da retenção tributária legalmente exigível, será compensada mediante abatimento correspondente nas parcelas vincendas do contrato, com discriminação expressa nos documentos de cobrança subsequentes.</p>
+<p>A compensação prevista na cláusula anterior fica condicionada à apresentação, pelo RESPONSÁVEL FINANCEIRO/CONTRATANTE, do comprovante de recolhimento do tributo retido ao órgão fazendário competente, ficando suspensa até o cumprimento desta exigência.</p>
+<p>Na hipótese de inexistência de parcelas vincendas ou de insuficiência do saldo pendente para absorção integral do crédito de compensação, a CAPITAL UPGRADE CAMPINAS efetuará o reembolso do valor residual em até 30 (trinta) dias úteis contados da apresentação do comprovante referido, desde que inexista qualquer débito em aberto do RESPONSÁVEL FINANCEIRO/CONTRATANTE perante a CAPITAL UPGRADE CAMPINAS.</p>
+<p>Existindo débitos em aberto do RESPONSÁVEL FINANCEIRO perante a CAPITAL UPGRADE CAMPINAS, o crédito de compensação tributária será imputado preferencialmente à liquidação dos débitos existentes, nos termos dos artigos 368 e seguintes do Código Civil, sendo restituído ao RESPONSÁVEL FINANCEIRO apenas o saldo remanescente, se houver.</p>
+<p>O RESPONSÁVEL FINANCEIRO declara estar ciente de que a obrigação de retenção e recolhimento dos tributos é de sua exclusiva responsabilidade, independentemente do regime tributário a que estiver submetido – seja o Regime do Simples Nacional, Lucro Presumido, Lucro Real ou outro legalmente aplicável -, não sendo a CAPITAL UPGRADE CAMPINAS responsável por penalidades, multas ou acréscimos decorrentes do inadimplemento desta obrigação pelo RESPONSÁVEL FINANCEIRO.</p>
+<p>Todas as obrigações pecuniárias decorrentes do presente instrumento são constituídas e devem ser cumpridas na cidade de <mark class="confirmar"><strong>Fortaleza, Estado do Ceará</strong></mark>, que fica desde já eleita como praça de pagamento para todos os fins de direito, inclusive para efeitos de protesto extrajudicial de títulos, cobrança judicial e execução de quaisquer obrigações líquidas, certas e exigíveis previstas neste Termo.</p>
+<p>O inadimplemento das obrigações financeiras aqui assumidas autoriza a CAPITAL UPGRADE CAMPINAS a promover o protesto dos títulos representativos da dívida perante o Cartório de Protestos competente na cidade de <mark class="confirmar"><strong>Fortaleza/CE</strong></mark>, independentemente de notificação prévia.</p>
+<h3 id="capitulo-4-obrigacoes-da-capital-upgrade-campinas">CAPÍTULO 4 – OBRIGAÇÕES DA CAPITAL UPGRADE CAMPINAS</h3>
+<h4 id="clausula-4-1-deveres-institucionais-e-operacionais">Cláusula 4.1 – Deveres institucionais e operacionais</h4>
+<p>Constituem responsabilidades da CAPITAL UPGRADE CAMPINAS no âmbito da execução de seus eventos e programas:</p>
+<p>(a) coordenar e operacionalizar os eventos e programas, regulamentando a participação dos inscritos e promovendo a adequada execução das atividades previstas, inclusive com a adoção de medidas corretivas sempre que necessárias;</p>
+<p>(b) disponibilizar, por meio de seus canais institucionais ou representantes autorizados, as informações pertinentes à estrutura, funcionamento e programação dos eventos, conforme a disponibilidade de sua equipe, palestrantes e consultores;</p>
+<p>(c) desenvolver o conteúdo técnico e prático dos programas, utilizando-se de materiais, metodologias, planilhas, apostilas e demais recursos intelectuais de titularidade exclusiva nos termos do Capítulo 7;</p>
+<p>(d) alterar, se necessário, a programação, a estrutura ou a data de realização dos eventos, mediante comunicação prévia ao PARTICIPANTE ou ao RESPONSÁVEL FINANCEIRO, sem que isso configure direito a reembolso de despesas acessórias, tais como transporte, hospedagem ou alimentação;</p>
+<p>(e) coletar e tratar dados pessoais imprescindíveis à execução do contrato, em conformidade com a Lei nº 13.709/2018 (LGPD), nos termos do Capítulo 8;</p>
+<p>(f) utilizar, sem ônus, a imagem e voz do PARTICIPANTE captadas durante os eventos para fins institucionais, promocionais e publicitários, em meio físico ou digital, nos limites, no prazo e na forma do Capítulo 7, observado o direito de oposição e de revogação ali assegurado;</p>
+<p>(g) suspender, a qualquer tempo, canais de inscrição (plataforma online, atendimento por consultores, presencial ou outros), resguardando os direitos dos PARTICIPANTES com inscrição já confirmada;</p>
+<p>(h) solicitar a retirada imediata do PARTICIPANTE que adotar condutas inadequadas ou que comprometam o bom andamento do evento;</p>
+<p>(i) eximir-se de responsabilidade por quaisquer custos adicionais assumidos pelo PARTICIPANTE em razão de cancelamento, remarcação, ausência ou indisponibilidade para comparecimento, ainda que por motivo de caso fortuito ou força maior.</p>
+<h3 id="capitulo-5-obrigacoes-do-participante-e-do-responsavel-financeiro">CAPÍTULO 5 – OBRIGAÇÕES DO PARTICIPANTE E DO RESPONSÁVEL FINANCEIRO</h3>
+<h4 id="clausula-5-1-deveres-gerais">Cláusula 5.1 – Deveres gerais</h4>
+<p>São deveres do PARTICIPANTE, e/ou do RESPONSÁVEL FINANCEIRO/CONTRATANTE quando aplicável:</p>
+<p>(a) declarar ciência e aceite integral dos presentes Termos no ato da inscrição ou aquisição do ingresso;</p>
+<p>(b) realizar o pagamento da contraprestação pecuniária ajustada, conforme os prazos e condições estipulados, observando-se, sem prejuízo das regras específicas de cada produto: (i) pagamento mínimo de 10% (dez por cento) ao realizar a compra; e (ii) quitação total em até 15 (quinze) dias antes do Evento, como critério de participação;</p>
+<p>(c) respeitar as normas de participação, incluindo regras de conduta e proteção da estrutura física e/ou digital disponibilizada durante o evento;</p>
+<p>(d) manter absoluta confidencialidade sobre dados, materiais, ferramentas, metodologias e informações técnicas a que tiver acesso, nos termos do Capítulo 6;</p>
+<p>(e) abster-se de registrar, divulgar, transmitir ou comercializar qualquer conteúdo do evento sem prévia e expressa autorização, sob pena das sanções previstas no Capítulo 7;</p>
+<p>(f) assegurar conduta respeitosa em relação à organização, palestrantes, patrocinadores e demais participantes;</p>
+<p>(g) nas inscrições realizadas por meio de pacotes, repassar os presentes Termos a todos os inscritos, responsabilizando-se solidariamente por eventuais infrações;</p>
+<p>(h) comunicar os dados dos PARTICIPANTES vinculados à compra em grupo com antecedência mínima de 15 (quinze) dias da realização do evento;</p>
+<p>(i) solicitar transferência de titularidade com antecedência mínima de 15 (quinze) dias, mediante envio de dados atualizados do novo participante, observadas as regras específicas do produto;</p>
+<p>(j) formalizar pedido de adiamento com pelo menos 30 (trinta) dias de antecedência da data do evento (quando aplicável), podendo transferir sua participação para outro programa dentro de até 12 (doze) meses, observadas as regras específicas do produto e mediante autorização da Capital Upgrade Campinas;</p>
+<p>(k) encaminhar pedido de rescisão contratual por escrito, via e-mail, respeitando as condições específicas previstas neste Termo quanto a prazos e devolução proporcional de valores;</p>
+<p>(l) abster-se de alterar, reproduzir, replicar, distribuir, desenvolver versões derivadas ou aplicar qualquer técnica de engenharia reversa, no todo ou em parte, sobre conteúdos, serviços ou produtos da CAPITAL UPGRADE CAMPINAS, ou de violar, de forma direta ou indireta, por qualquer meio, os direitos exclusivos da CAPITAL UPGRADE CAMPINAS sobre quaisquer de suas versões ou propriedades intelectuais;</p>
+<p>(m) disponibilizar a todos os Participantes por ele inscritos o presente Termo para conhecimento e anuência, sob pena de responder solidariamente com o Participante em eventual infração que este venha a cometer, caso o Participante alegue o não recebimento do referido Termo.</p>
+<h4 id="clausula-5-2-participante-matriculado-por-terceiro">Cláusula 5.2 – Participante matriculado por terceiro</h4>
+<p>Todo Participante matriculado por terceiro somente poderá participar do Evento se concordar integralmente com o presente Termo. O exercício de qualquer direito como participante comprova o total conhecimento e anuência do Participante, quando este for matriculado por terceiro.</p>
+<p>Na hipótese de o Participante matriculado por terceiro, ou seja, por Responsável Financeiro, infringir qualquer das disposições previstas no presente Termo, deverá, como qualquer outro Participante, responder nas mesmas condições previstas neste documento.</p>
+<p>Caso o Participante matriculado por terceiro, em eventual irregularidade, alegue desconhecimento do presente Termo, o Responsável Financeiro que o matriculou responderá no seu lugar, uma vez que cabe ao Responsável Financeiro comprovar o recebimento e a anuência do presente Termo para o Participante que foi por ele matriculado.</p>
+<h4 id="clausula-5-3-outras-obrigacoes-do-participante">Cláusula 5.3 – Outras obrigações do Participante</h4>
+<p>É vedado o ingresso ou a permanência no local sob efeito de bebida alcoólica ou de substância que comprometa a participação, a segurança ou a convivência, bem como o consumo de bebidas alcoólicas e de substâncias ilícitas durante o Evento e seus intervalos, autorizada a retirada imediata em caso de inobservância.</p>
+<h3 id="capitulo-6-confidencialidade-e-sigilo">CAPÍTULO 6 – CONFIDENCIALIDADE E SIGILO</h3>
+<h4 id="clausula-6-1-obrigacao-geral-de-sigilo">Cláusula 6.1 – Obrigação geral de sigilo</h4>
+<p>O PARTICIPANTE, bem como o RESPONSÁVEL FINANCEIRO/CONTRATANTE quando aplicável, compromete-se a manter absoluto sigilo e confidencialidade sobre todos os dados, documentos, materiais, especificações técnicas, informações comerciais ou estratégicas a que tiver acesso durante a execução ou em decorrência da sua participação nos eventos e programas promovidos pela CAPITAL UPGRADE CAMPINAS.</p>
+<p>Essa obrigação de confidencialidade abrange, inclusive, informações relacionadas a outros participantes, bem como materiais e conteúdos de propriedade exclusiva da CAPITAL UPGRADE CAMPINAS utilizados para a realização dos eventos, e perdurará por prazo indeterminado, abrangendo todas as interações, dinâmicas e conteúdos obtidos no contexto da participação.</p>
+<h4 id="clausula-6-2-abrangencia">Cláusula 6.2 – Abrangência</h4>
+<p>A obrigação de confidencialidade abrange todas as fórmulas, materiais, apostilas, planilhas, metodologias, apresentações, ferramentas e dados entregues ou compartilhados durante o evento ou programa, pertencentes à CAPITAL UPGRADE CAMPINAS, a empresas parceiras ou a quaisquer outros participantes.</p>
+<h4 id="clausula-6-3-condutas-vedadas">Cláusula 6.3 – Condutas vedadas</h4>
+<p>O PARTICIPANTE compromete-se a não divulgar, reproduzir, disponibilizar, comercializar ou de qualquer forma tornar acessíveis a terceiros as informações e conteúdos a que tiver acesso, salvo mediante autorização expressa e por escrito da CAPITAL UPGRADE CAMPINAS.</p>
+<h4 id="clausula-6-4-excecoes">Cláusula 6.4 – Exceções</h4>
+<p>A obrigação de sigilo não se aplicará nos casos em que:</p>
+<p>(I) houver autorização expressa e formal da CAPITAL UPGRADE CAMPINAS;</p>
+<p>(II) as informações já forem comprovadamente de domínio público à época do acesso; ou</p>
+<p>(III) o conteúdo for inerente à atividade empresarial, setor de mercado ou tipo de negócio do PARTICIPANTE, sem relação direta com os eventos ou materiais obtidos.</p>
+<h4 id="clausula-6-5-vedacao-concorrencial-correlata">Cláusula 6.5 – Vedação concorrencial correlata</h4>
+<p>As obrigações deste Capítulo vedam qualquer utilização indevida dos materiais, métodos ou conteúdos obtidos no evento com finalidade concorrencial, seja direta ou indiretamente, com ou sem intuito comercial.</p>
+<p>O RESPONSÁVEL FINANCEIRO e/ou PARTICIPANTE declara-se ciente de que o descumprimento deste Capítulo poderá ensejar a rescisão imediata deste Termo e a adoção de medidas administrativas, civis e judiciais cabíveis, inclusive para a reparação integral dos prejuízos causados.</p>
+<h3 id="capitulo-7-propriedade-intelectual-e-uso-de-imagem-e-voz">CAPÍTULO 7 – PROPRIEDADE INTELECTUAL E USO DE IMAGEM E VOZ</h3>
+<h4 id="clausula-7-1-titularidade-e-protecao-do-conteudo">Cláusula 7.1 – Titularidade e proteção do conteúdo</h4>
+<p>Todo o conteúdo disponibilizado nos eventos e programas realizados pela CAPITAL UPGRADE CAMPINAS é protegido por direitos autorais e demais normas aplicáveis à propriedade intelectual.</p>
+<p>As fórmulas, materiais, apostilas, planilhas, metodologias e formas de apresentação de dados utilizadas ou entregues aos PARTICIPANTES durante os eventos são de propriedade intelectual exclusiva da CAPITAL UPGRADE CAMPINAS, sendo conferido ao PARTICIPANTE apenas o direito de uso restrito para a execução dos programas contratados.</p>
+<h4 id="clausula-7-2-proibicoes-especificas">Cláusula 7.2 – Proibições específicas</h4>
+<p>É estritamente proibida a reprodução, divulgação, comercialização, transmissão, modificação ou compartilhamento desses conteúdos, por qualquer meio físico ou digital, sem a autorização expressa e por escrito da CAPITAL UPGRADE CAMPINAS.</p>
+<p>É igualmente vedado ao PARTICIPANTE gravar, registrar ou transmitir, por qualquer meio, vídeo, áudio, imagem ou outro formato digital das atividades realizadas no evento, sob pena de responsabilização civil e criminal.</p>
+<h4 id="clausula-7-3-multa-por-infracao-a-propriedade-intelectual">Cláusula 7.3 – Multa por infração à propriedade intelectual</h4>
+<p>Sem prejuízo das demais sanções previstas neste Termo e das multas específicas constantes da Parte II para cada produto, o descumprimento das vedações deste Capítulo acarretará ao infrator a aplicação de multa no valor de R$ 15.000,00 (quinze mil reais) por item divulgado, reproduzido ou comercializado indevidamente, sem prejuízo da apuração de danos materiais e morais em sede judicial.</p>
+<h4 id="clausula-7-4-autorizacao-de-uso-de-imagem-voz-e-nome">Cláusula 7.4 – Autorização de uso de imagem, voz e nome</h4>
+<p>O PARTICIPANTE, ao aderir a este Termo, autoriza a utilização gratuita e não exclusiva de sua imagem, voz, nome e eventuais declarações, captadas durante a realização do evento, pela CAPITAL UPGRADE CAMPINAS e pelas sociedades controladoras, controladas ou sob controle comum, para fins institucionais, promocionais e publicitários, em materiais impressos ou digitais, mídias sociais, websites, relatórios, apresentações e peças de marketing próprias, sem que disso decorra qualquer obrigação de pagamento ou compensação ao PARTICIPANTE.</p>
+<p>7.4.1. A autorização vigora pelo prazo de 5 (cinco) anos, contado da data de encerramento do evento em que a captação ocorreu, e abrange o território nacional, bem como as plataformas digitais de alcance global utilizadas pela CAPITAL UPGRADE CAMPINAS em seus canais oficiais. Encerrado esse prazo, a manutenção do uso dependerá de nova autorização do PARTICIPANTE.</p>
+<p>7.4.2. A utilização da imagem, voz ou nome do PARTICIPANTE por patrocinadores, parceiros comerciais ou quaisquer outros terceiros não está abrangida por esta cláusula e depende de autorização específica do próprio PARTICIPANTE.</p>
+<p>7.4.3. A autorização é revogável a qualquer tempo, sem custo e sem necessidade de justificativa, mediante manifestação dirigida a financeirocampinas@capitalupgrade.com.br, com efeitos sobre os usos futuros. Recebida a revogação, a CAPITAL UPGRADE CAMPINAS cessará a utilização em novas peças e promoverá, em até 15 (quinze) dias, a retirada da imagem dos canais digitais sob sua administração, na medida do tecnicamente exequível.</p>
+<p>7.4.4. A revogação não alcança as peças, publicações e materiais já veiculados até a data da manifestação, notadamente exemplares físicos já distribuídos e reproduções realizadas por terceiros fora do controle da CAPITAL UPGRADE CAMPINAS, cuja retirada é materialmente inexequível, nem o acervo histórico e documental dos eventos, mantido para fins de registro e sem finalidade promocional.</p>
+<p>7.4.5. Não se sujeitam ao regime desta cláusula as imagens de caráter panorâmico ou de conjunto, em que o PARTICIPANTE não seja o objeto principal da captação nem individualmente identificável.</p>
+<p>7.4.6. A autorização prevista nesta cláusula tem natureza de autorização de uso de imagem, nos termos do art. 20 do Código Civil, revogável na forma da cláusula 7.4.3. O tratamento dos dados pessoais dela decorrente fundamenta-se no legítimo interesse do controlador para finalidade institucional, promocional e publicitária própria (art. 7º, IX, da Lei nº 13.709/2018), observado, em tudo o mais, o disposto no Capítulo 8, e cessando o tratamento com a revogação ou com a oposição do titular.</p>
+<h4 id="clausula-7-5-oposicao-previa-e-revogacao">Cláusula 7.5 – Oposição prévia e revogação</h4>
+<p>O PARTICIPANTE que não deseje autorizar a utilização de sua imagem e voz nas condições da cláusula 7.4 poderá manifestar-se por e-mail, até 15 (quinze) dias úteis antes do início do evento, para o endereço financeirocampinas@capitalupgrade.com.br, hipótese em que a CAPITAL UPGRADE CAMPINAS adotará as medidas operacionais ao seu alcance para evitar a captação individualizada durante o evento.</p>
+<p>7.5.1. A não observância do prazo previsto nesta cláusula não prejudica o exercício da revogação assegurada na cláusula 7.4.3, exercível a qualquer tempo, sem custo e por procedimento facilitado.</p>
+<p>7.5.2. A oposição prévia e a revogação não produzem qualquer efeito sobre a contratação, o preço, a inscrição, a participação nos eventos e programas ou o acesso a conteúdos, nem ensejam tratamento diferenciado de qualquer natureza.</p>
+<h3 id="capitulo-8-protecao-de-dados-pessoais">CAPÍTULO 8 – PROTEÇÃO DE DADOS PESSOAIS</h3>
+<h4 id="clausula-8-1-controlador-e-encarregado">Cláusula 8.1 – Controlador e encarregado</h4>
+<p>A controladora dos dados pessoais tratados na execução deste Termo é a LL RODRIGUES DO CARMO COMÉRCIO DE LIVROS YESHUA LTDA (CAPITAL UPGRADE CAMPINAS), inscrita no CNPJ sob o nº 29.716.403/0001-13. As <mark class="confirmar"><strong>Intervenientes Anuentes</strong></mark> indicadas no Contrato atuam como sociedades sob controle comum, na forma da cláusula 8.4, ou como operadoras, quando tratem dados exclusivamente conforme instruções da controladora. O encarregado pelo tratamento, nos termos do art. 41 da Lei nº 13.709/2018, pode ser contatado em financeirocampinas@capitalupgrade.com.br.</p>
+<h4 id="clausula-8-2-dados-tratados">Cláusula 8.2 – Dados tratados</h4>
+<p>São tratados: dados de identificação (nome completo, CPF, documento de identidade); dados de contato (e-mail, telefone, endereço); dados de qualificação profissional (empresa, cargo ou função, segmento de atuação); dados de pagamento; registros de participação nos eventos e programas; e, quando o RESPONSÁVEL FINANCEIRO for pessoa jurídica, dados de identificação e contato do seu representante legal.</p>
+<h4 id="clausula-8-3-finalidades-e-bases-legais">Cláusula 8.3 – Finalidades e bases legais</h4>
+<p>Os dados são tratados exclusivamente para as finalidades abaixo:</p>
+<p>(a) execução deste Termo e dos contratos dele decorrentes, incluindo inscrição, credenciamento, comunicação operacional, emissão de documentos fiscais e suporte – art. 7º, V;</p>
+<p>(b) cumprimento de obrigações legais e regulatórias e exercício regular de direitos em processo – art. 7º, II e VI;</p>
+<p>(c) cobrança e inclusão em cadastros de inadimplentes, na forma do Capítulo 10 – art. 7º, V e IX;</p>
+<p>(d) envio de comunicações institucionais e promocionais da CAPITAL UPGRADE CAMPINAS e das sociedades do seu grupo econômico sobre produtos, eventos e programas próprios – art. 7º, IX;</p>
+<p>(e) compartilhamento de dados profissionais de contato com patrocinadores e parceiros comerciais, na forma da cláusula 8.5 – art. 7º, IX, ou art. 7º, I, havendo manifestação específica de consentimento na forma da cláusula 8.5.3.</p>
+<h4 id="clausula-8-4-sociedades-do-grupo-economico">Cláusula 8.4 – Sociedades do grupo econômico</h4>
+<p>Os dados poderão ser compartilhados com as sociedades controladoras, controladas ou sob controle comum da CAPITAL UPGRADE CAMPINAS, para as finalidades da cláusula 8.3, observadas as mesmas bases legais e salvaguardas.</p>
+<h4 id="clausula-8-5-patrocinadores-e-parceiros-comerciais">Cláusula 8.5 – Patrocinadores e parceiros comerciais</h4>
+<p>A CAPITAL UPGRADE CAMPINAS poderá compartilhar os dados profissionais de contato do PARTICIPANTE e/ou CONTRATANTE – limitados a nome completo, empresa, cargo ou função, endereço de e-mail e telefone de contato – com os patrocinadores e parceiros comerciais relacionados no Guia do Participante, para que estes apresentem ofertas de produtos e serviços relacionados à atividade empresarial do CONTRATANTE e/ou PARTICIPANTE.</p>
+<p>8.5.1. O tratamento fundamenta-se no legítimo interesse (art. 7º, IX, da Lei nº 13.709/2018), consideradas a natureza empresarial da relação, a finalidade de conexão e geração de negócios que caracteriza os eventos e programas da CAPITAL UPGRADE CAMPINAS, e a limitação do tratamento a dados profissionais de contato.</p>
+<p>8.5.2. A relação de patrocinadores e parceiros indica razão social, CNPJ e a finalidade do contato, consta do Guia do Participante enviado ao CONTRATANTE e/ou PARTICIPANTE no seu cadastro e, quanto aos demais titulares, da primeira comunicação a eles dirigida. As versões anteriores são arquivadas pela CAPITAL UPGRADE CAMPINAS com indicação de vigência, e o compartilhamento alcança exclusivamente os parceiros constantes da relação vigente na data do cadastro, da inscrição ou da contratação do titular, ressalvado o disposto na cláusula 8.13.</p>
+<p>8.5.3. Havendo manifestação específica de consentimento do CONTRATANTE e/ou PARTICIPANTE quanto ao compartilhamento, esta prevalecerá sobre o disposto nesta cláusula, passando o tratamento a reger-se pelo art. 7º, I, da Lei nº 13.709/2018.</p>
+<p>8.5.3.1. Considera-se manifestação específica, para os fins desta cláusula, a autorização colhida do próprio CONTRATANTE e/ou PARTICIPANTE no fluxo de assinatura eletrônica do Contrato de Compra de Ingresso.</p>
+<p>8.5.3.2. A CAPITAL UPGRADE CAMPINAS mantém, durante toda a vigência da relação e por 5 (cinco) anos após o seu término, o registro comprobatório de cada manifestação, contendo o inteiro teor do texto apresentado ao titular, a versão da relação de patrocinadores e parceiros vigente na data, e a identificação do meio e do momento da coleta, disponibilizando-o em até 5 (cinco) dias úteis mediante solicitação do titular, de patrocinador ou parceiro, ou de autoridade.</p>
+<p>8.5.3.3. O consentimento é revogável a qualquer tempo, sem custo e por procedimento facilitado, em financeirocampinas@capitalupgrade.com.br. Recebida a revogação, a CAPITAL UPGRADE CAMPINAS cessará imediatamente o compartilhamento e a comunicará, em até 5 (cinco) dias úteis, aos patrocinadores e parceiros que já tiverem recebido os dados, para eliminação, na forma do art. 18, VI, da Lei nº 13.709/2018.</p>
+<p>8.5.3.4. A recusa da autorização e a sua revogação não produzem qualquer efeito sobre a contratação, o preço, a inscrição, a participação nos eventos e programas ou o acesso a conteúdos, nem ensejam tratamento diferenciado de qualquer natureza.</p>
+<p>8.5.4. O registro de que trata a cláusula 8.11 indicará, quanto a cada titular, a base legal aplicável ao compartilhamento realizado.</p>
+<h4 id="clausula-8-6-dados-nao-compartilhados">Cláusula 8.6 – Dados não compartilhados</h4>
+<p>O compartilhamento previsto na cláusula 8.5 limita-se aos campos ali indicados. Não são compartilhados com patrocinadores ou parceiros comerciais: CPF, documento de identidade, endereço residencial, dados de pagamento, histórico de contratação ou de consumo, registros de participação, conteúdo de interações em mentorias, grupos ou canais de atendimento, nem qualquer dado pessoal sensível na definição do art. 5º, II, da Lei nº 13.709/2018.</p>
+<h4 id="clausula-8-7-direito-de-oposicao">Cláusula 8.7 – Direito de oposição</h4>
+<p>O PARTICIPANTE pode se opor ao compartilhamento previsto na cláusula 8.5, e ao recebimento das comunicações da cláusula 8.3 (d), a qualquer momento, sem custo e por procedimento facilitado, em financeirocampinas@capitalupgrade.com.br ou pelo link de descadastramento presente em todas as comunicações.</p>
+<p>8.7.1. Recebida a oposição, a CAPITAL UPGRADE CAMPINAS cessará imediatamente o compartilhamento e comunicará a oposição, em até 5 (cinco) dias úteis, aos patrocinadores e parceiros que já tiverem recebido os dados, para que também cessem o tratamento.</p>
+<p>8.7.2. A oposição não produz qualquer efeito sobre a contratação, o preço, a inscrição, a participação nos eventos e programas ou o acesso a conteúdos, nem enseja tratamento diferenciado de qualquer natureza.</p>
+<h4 id="clausula-8-8-posicao-dos-parceiros">Cláusula 8.8 – Posição dos parceiros</h4>
+<p>A partir do recebimento, cada patrocinador ou parceiro atua como controlador autônomo dos dados e responde exclusivamente pelo tratamento que realizar, inclusive pela finalidade, pelo conteúdo, pela forma e pela frequência das suas abordagens, e pelo atendimento às requisições dos titulares. O CONTRATANTE e/ou PARTICIPANTE poderá exercer seus direitos e solicitar o descadastramento diretamente junto ao respectivo parceiro, nos canais oficiais dele.</p>
+<h4 id="clausula-8-9-compartilhamento-independente-de-manifestacao-do-titular">Cláusula 8.9 – Compartilhamento independente de manifestação do titular</h4>
+<p>Independem de manifestação do CONTRATANTE e/ou PARTICIPANTE, por decorrerem de outras bases legais: o compartilhamento com autoridades administrativas e judiciais no âmbito de suas competências; com órgãos de proteção ao crédito, na forma do Capítulo 10; e com operadores contratados pela CAPITAL UPGRADE CAMPINAS para serviços de tecnologia, pagamento, comunicação, credenciamento e logística, que tratam os dados exclusivamente conforme instruções da CAPITAL UPGRADE CAMPINAS.</p>
+<h4 id="clausula-8-10-direitos-do-titular">Cláusula 8.10 – Direitos do titular</h4>
+<p>É assegurado ao CONTRATANTE e/ou PARTICIPANTE, mediante requisição ao encarregado, o exercício dos direitos do art. 18 da Lei nº 13.709/2018: confirmação da existência de tratamento; acesso; correção de dados incompletos, inexatos ou desatualizados; anonimização, bloqueio ou eliminação de dados desnecessários, excessivos ou tratados em desconformidade; portabilidade; eliminação dos dados tratados com consentimento; informação sobre as entidades públicas e privadas com as quais os dados foram compartilhados; e revisão de decisões automatizadas. As requisições são atendidas nos prazos legais, sem custo.</p>
+<h4 id="clausula-8-11-registro-e-comprovacao">Cláusula 8.11 – Registro e comprovação</h4>
+<p>A CAPITAL UPGRADE CAMPINAS mantém registro das operações de compartilhamento, com indicação de data, destinatário e campos transmitidos, disponibilizando-o em até 5 (cinco) dias úteis mediante solicitação fundamentada do titular, de parceiro ou de autoridade.</p>
+<h4 id="clausula-8-12-seguranca-retencao-e-incidentes">Cláusula 8.12 – Segurança, retenção e incidentes</h4>
+<p>A CAPITAL UPGRADE CAMPINAS adota medidas técnicas e administrativas de segurança e trata apenas os dados necessários a cada finalidade. Os dados são eliminados ao término da finalidade, observados os prazos legais de guarda, notadamente o de 5 (cinco) anos da legislação civil. Em caso de incidente de segurança relevante, o titular e a Autoridade Nacional de Proteção de Dados serão comunicados na forma do art. 48 da Lei nº 13.709/2018.</p>
+<h4 id="clausula-8-13-alteracoes">Cláusula 8.13 – Alterações</h4>
+<p>Alterações relevantes nas informações desta cláusula, em especial na relação de patrocinadores e parceiros, serão comunicadas ao CONTRATANTE e/ou PARTICIPANTE com destaque específico do teor da alteração, na forma do art. 9º, § 6º, da Lei nº 13.709/2018, facultada a oposição a qualquer tempo.</p>
+<h3 id="capitulo-9-regime-geral-de-cancelamento-rescisao-e-reembolso">CAPÍTULO 9 – REGIME GERAL DE CANCELAMENTO, RESCISÃO E REEMBOLSO</h3>
+<p>As regras deste Capítulo aplicam-se aos Cursos de Imersão Gestão Inteligente (GI) e Gestão do Crescimento (GC), ao Ela Lidera e ao <mark class="confirmar"><strong>Déboras</strong></mark>, ressalvadas as disposições específicas da Parte II. O Ambição em Negócios e a Mentoria Gestão Aplicada (MGA) possuem regime próprio de cancelamento, rescisão e reembolso, consolidado na Parte II, aplicando-se subsidiariamente este Capítulo quanto ao procedimento, à rescisão parcial em Pacotes e ao prazo de restituição.</p>
+<h4 id="clausula-9-1-rescisao-por-iniciativa-do-participante-e-ou-responsavel-">Cláusula 9.1 – Rescisão por iniciativa do PARTICIPANTE e/ou RESPONSÁVEL FINANCEIRO/CONTRATANTE</h4>
+<p>A rescisão contratual por iniciativa do PARTICIPANTE (em aquisições individuais) ou do RESPONSÁVEL FINANCEIRO (em compras por pacote) deverá observar as seguintes condições:</p>
+<p>(a) nas contratações realizadas fora do estabelecimento comercial, notadamente por telefone, aplicativo de mensagens, e-mail ou plataforma digital, é assegurada a devolução integral dos valores pagos, sem qualquer penalidade, desde que o pedido de cancelamento seja formalizado no prazo de até 7 (sete) dias corridos contados da data da compra, nos termos do art. 49 do Código de Defesa do Consumidor;</p>
+<p>(b) em caso de rescisão solicitada com pelo menos 25 (vinte e cinco) dias de antecedência da data do evento/treinamento, será aplicada retenção de 30% (vinte por cento) sobre o valor total contratado;</p>
+<p>(c) para pedidos realizados com antecedência inferior a 25 (vinte e cinco) dias, mas igual ou superior a 20 (vinte) dias, será aplicada retenção de 40% (quarenta por cento) sobre o valor total contratado;</p>
+<p>(d) para pedidos com antecedência inferior a 20 (vinte) dias, mas igual ou superior a 15 (quinze) dias, será aplicada retenção de 60% (sessenta por cento) sobre o valor total contratado;</p>
+<p>(e) para pedidos de cancelamento realizados com menos de 15 (quinze) dias de antecedência da data do evento/treinamento, será aplicada retenção de 80% (oitenta por cento) sobre o valor total contratado.</p>
+<p>Os percentuais de retenção previstos nesta cláusula são estabelecidos em caráter de cláusula penal compensatória, visando a recompor a CAPITAL UPGRADE CAMPINAS por custos e despesas efetivamente incorridos e não reembolsáveis junto a fornecedores, parceiros e pela alocação de estrutura, que são realizados com base no número limitado de participantes confirmados.</p>
+<p>A solicitação deverá ser encaminhada por escrito, exclusivamente para o seguinte endereço eletrônico: financeirocampinas@capitalupgrade.com.br.</p>
+<p>Nos casos de aquisição por pacote, admite-se a rescisão parcial, hipótese em que os percentuais de retenção incidirão proporcionalmente sobre os ingressos cancelados, com base no valor unitário correspondente.</p>
+<p>Eventuais valores a serem restituídos serão creditados no prazo de até 30 (trinta) dias úteis, contados da confirmação dos dados bancários fornecidos ou da data da solicitação, conforme critério administrativo da CAPITAL UPGRADE CAMPINAS.</p>
+<p>As obrigações financeiras remanescentes, tais como parcelas vincendas, permanecem exigíveis, inclusive com a aplicação das penalidades previstas em caso de mora.</p>
+<h4 id="clausula-9-2-desistencia-ou-nao-comparecimento">Cláusula 9.2 – Desistência ou não comparecimento</h4>
+<p>A desistência unilateral do PARTICIPANTE, assim como o não comparecimento ao evento (inclusive por caso fortuito ou força maior), não ensejarão qualquer devolução dos valores pagos. Permanecerá, ainda, a obrigação de quitação das parcelas pendentes, conforme originalmente pactuado.</p>
+<p>Na hipótese de não comparecimento por motivo de caso fortuito ou força maior, devidamente comprovado pelo PARTICIPANTE em até 48 (quarenta e oito) horas após o término do evento, não haverá devolução dos valores, mas será concedido um crédito no valor integral pago, para utilização em outro evento da CAPITAL UPGRADE CAMPINAS no prazo de 12 (doze) meses.</p>
+<h4 id="clausula-9-3-adiamento-por-iniciativa-do-participante">Cláusula 9.3 – Adiamento por iniciativa do PARTICIPANTE</h4>
+<p>O adiamento da participação somente será admitido se formalmente solicitado com antecedência mínima de 30 (trinta) dias da data prevista para o evento. Fora desse prazo, não será possível a remarcação nem haverá restituição de valores.</p>
+<p>Para os Cursos de Imersão GI e GC, o adiamento, quando admitido, poderá ser aplicado a outro programa equivalente, com realização no prazo máximo de 12 (doze) meses, contados da data da compra.</p>
+<h4 id="clausula-9-4-transferencia-de-titularidade">Cláusula 9.4 – Transferência de titularidade</h4>
+<p>A transferência da inscrição para terceiro será permitida até 15 (quinze) dias antes da data do evento, mediante solicitação formal enviada para: comercialcampinas@capitalupgrade.com.br.</p>
+<p>A solicitação deverá conter todas as informações necessárias do novo PARTICIPANTE. Ressalta-se que as obrigações financeiras permanecerão vinculadas ao PARTICIPANTE ou RESPONSÁVEL FINANCEIRO/CONTRATANTE original, não havendo qualquer restituição decorrente da substituição.</p>
+<p>No caso de compras por pacote, a solicitação deverá ser realizada exclusivamente pelo RESPONSÁVEL FINANCEIRO/CONTRATANTE.</p>
+<h4 id="clausula-9-5-cancelamento-ou-alteracao-de-data-por-iniciativa-da-capit">Cláusula 9.5 – Cancelamento ou alteração de data por iniciativa da CAPITAL UPGRADE CAMPINAS</h4>
+<p>A CAPITAL UPGRADE CAMPINAS reserva-se o direito de realizar alterações na programação ou na data de realização dos eventos, mediante aviso prévio ao PARTICIPANTE ou ao RESPONSÁVEL FINANCEIRO/CONTRATANTE por meio dos canais oficiais da organização.</p>
+<p>Em caso de cancelamento ou alteração de data por parte da organização, não será devida qualquer indenização ou reembolso por despesas indiretas, tais como passagens aéreas, hospedagens, taxas de cancelamento ou quaisquer outras correlatas.</p>
+<h4 id="clausula-9-6-rescisao-por-conduta-ofensiva">Cláusula 9.6 – Rescisão por conduta ofensiva</h4>
+<p>A prática de ato de calúnia, injúria ou difamação pública contra a CAPITAL UPGRADE CAMPINAS acarretará a rescisão unilateral, independentemente de notificação prévia, com aplicação das penalidades previstas neste Termo e possível responsabilização civil e criminal conforme a legislação vigente. Em tal hipótese, também se configurará a perda dos valores já pagos.</p>
+<h3 id="capitulo-10-inadimplemento-mora-e-reajuste">CAPÍTULO 10 – INADIMPLEMENTO, MORA E REAJUSTE</h3>
+<h4 id="clausula-10-1-encargos-moratorios-regime-geral">Cláusula 10.1 – Encargos moratórios (regime geral)</h4>
+<p>Em caso de inadimplemento, e ressalvadas as regras específicas de cada produto na Parte II, incidirão: (I) multa moratória de 2% (dois por cento) sobre o valor em atraso; (II) juros de mora de 1% (um por cento) ao mês, calculados pro rata die; e (III) correção monetária, com base no índice IGP-M/FGV ou outro que venha a substituí-lo.</p>
+<h4 id="clausula-10-2-reajuste">Cláusula 10.2 – Reajuste</h4>
+<p>A CAPITAL UPGRADE CAMPINAS reserva-se o direito de realizar reajustes nos valores dos produtos e serviços a cada 12 (doze) meses, ou em periodicidade inferior em caso de variações significativas de mercado ou alteração substancial na estrutura dos programas, utilizando como base índices oficiais de inflação ou outro critério legítimo e proporcional.</p>
+<h4 id="clausula-10-3-negativacao-e-protesto">Cláusula 10.3 – Negativação e protesto</h4>
+<p>O não cumprimento das obrigações financeiras assumidas pelo RESPONSÁVEL FINANCEIRO e/ou PARTICIPANTE será considerado violação dos termos acordados com a CAPITAL UPGRADE CAMPINAS. Nessa hipótese, a CAPITAL UPGRADE CAMPINAS poderá incluir o nome do RESPONSÁVEL FINANCEIRO e/ou PARTICIPANTE em cadastros de inadimplentes, como SERASA, SPC, entre outros, bem como promover o protesto de eventuais títulos extrajudiciais.</p>
+<p>Essa negativação será realizada após o prazo de até 3 (três) dias contados do envio de notificação por e-mail ou outras ferramentas de comunicação, caso o pagamento não seja regularizado.</p>
+<h3 id="capitulo-11-nao-aliciamento">CAPÍTULO 11 – NÃO ALICIAMENTO</h3>
+<h4 id="clausula-11-1-vedacao-a-contratacao-de-colaboradores">Cláusula 11.1 – Vedação à contratação de colaboradores</h4>
+<p>Durante a vigência do contrato e por 1 (um) ano após seu término, é vedado ao PARTICIPANTE ou RESPONSÁVEL FINANCEIRO/CONTRATANTE contratar ou solicitar serviços de colaboradores da CAPITAL UPGRADE CAMPINAS. O descumprimento implicará multa equivalente a 12 (doze) meses da remuneração do profissional aliciado.</p>
+<h3 id="capitulo-12-penalidades-gerais">CAPÍTULO 12 – PENALIDADES GERAIS</h3>
+<h4 id="clausula-12-1-consequencias-do-descumprimento">Cláusula 12.1 – Consequências do descumprimento</h4>
+<p>O descumprimento de qualquer das obrigações estipuladas neste Termo sujeitará a parte infratora, sem prejuízo das penalidades específicas previstas em cada Capítulo e na Parte II para cada produto:</p>
+<p>(I) à rescisão imediata do presente Termo, com perda dos valores já pagos, nos termos deste Capítulo 12 e do Capítulo 9;</p>
+<p>(II) à aplicação das multas previstas neste Termo, acumuladamente quando cabível;</p>
+<p>(III) à responsabilização civil e criminal cabível, inclusive para reparação integral dos danos causados.</p>
+<h4 id="clausula-12-2-rescisao-por-calunia-difamacao-ou-injuria">Cláusula 12.2 – Rescisão por calúnia, difamação ou injúria</h4>
+<p>Em caso de prática de calúnia, difamação ou injúria pública contra a CAPITAL UPGRADE CAMPINAS, a organização poderá promover a rescisão unilateral, independentemente de notificação prévia, com aplicação automática das penalidades previstas neste Termo, além de adoção das medidas judiciais cabíveis.</p>
+<h3 id="capitulo-13-disposicoes-finais">CAPÍTULO 13 – DISPOSIÇÕES FINAIS</h3>
+<h4 id="clausula-13-1-tolerancia-e-nao-renuncia">Cláusula 13.1 – Tolerância e não renúncia</h4>
+<p>A tolerância de qualquer das Partes quanto ao descumprimento de qualquer obrigação prevista neste Termo não será interpretada como novação, renúncia a direito, moratória ou alteração tácita de suas cláusulas. Trata-se de mera liberalidade, não impedindo a Parte tolerante de exigir, a qualquer tempo, o fiel cumprimento das obrigações assumidas.</p>
+<h4 id="clausula-13-2-carater-irrevogavel-e-irretratavel">Cláusula 13.2 – Caráter irrevogável e irretratável</h4>
+<p>Este Termo obriga as Partes por si, seus herdeiros e/ou sucessores, em caráter irrevogável e irretratável, sendo vedado qualquer direito de arrependimento após a sua formalização, salvo expressa previsão contratual e ressalvados os direitos do titular de dados previstos no Capítulo 8, exercíveis a qualquer tempo.</p>
+<p>13.2.1. Ficam igualmente ressalvados o direito de oposição e a revogação da autorização de uso de imagem, voz e nome previstos nas cláusulas 7.4.3 e 7.5, exercíveis a qualquer tempo, sem que a natureza irrevogável e irretratável deste Termo lhes seja oponível.</p>
+<h4 id="clausula-13-3-vedacao-a-cessao-de-direitos">Cláusula 13.3 – Vedação à cessão de direitos</h4>
+<p>A alienação ou cessão, total ou parcial, dos direitos e obrigações decorrentes deste Termo somente será válida mediante autorização prévia e expressa da outra Parte, por meio de instrumento escrito.</p>
+<h4 id="clausula-13-4-alteracoes-contratuais">Cláusula 13.4 – Alterações contratuais</h4>
+<p>Eventuais alterações a este Termo somente terão validade se formalizadas por escrito, em instrumento aditivo devidamente assinado por ambas as Partes.</p>
+<h4 id="clausula-13-5-efeitos-exclusivos-entre-as-partes">Cláusula 13.5 – Efeitos exclusivos entre as Partes</h4>
+<p>Nenhuma disposição deste Termo poderá ser interpretada de forma a conferir qualquer direito, garantia ou benefício a terceiros que não sejam expressamente partes neste instrumento.</p>
+<h4 id="clausula-13-6-autonomia-das-clausulas">Cláusula 13.6 – Autonomia das cláusulas</h4>
+<p>Caso qualquer cláusula deste Termo seja considerada nula, inválida ou inexequível, tal fato não afetará as demais disposições, que permanecerão plenamente válidas e eficazes.</p>
+<h4 id="clausula-13-7-titulo-executivo-extrajudicial">Cláusula 13.7 – Título executivo extrajudicial</h4>
+<p>Este Termo e o Contrato de Compra de Ingresso constituem instrumento único e indivisível e valem como título executivo extrajudicial quanto às obrigações líquidas, certas e exigíveis neles previstas, notadamente as obrigações pecuniárias cujo valor total, número de parcelas, vencimentos e meio de pagamento constam do Contrato de Compra de Ingresso.</p>
+<p>13.7.1. A aceitação eletrônica deste Termo e do Contrato de Compra de Ingresso é válida, eficaz e vinculante para todos os fins, nos termos do art. 784, inciso III e § 4º, do Código de Processo Civil, e do art. 10, § 2º, da Medida Provisória nº 2.200-2/2001, independentemente da assinatura de testemunhas.</p>
+<p>13.7.2. O RESPONSÁVEL FINANCEIRO e o PARTICIPANTE reconhecem a autenticidade, a integridade e a validade dos registros eletrônicos de inscrição, pagamento e demais dados de conexão mantidos pela CAPITAL UPGRADE CAMPINAS como meio de prova da manifestação de vontade, comprometendo-se a não impugná-los exclusivamente em razão da sua forma eletrônica ou da ausência de certificação digital no padrão ICP-Brasil.</p>
+<h4 id="clausula-13-8-declaracoes-das-partes">Cláusula 13.8 – Declarações das Partes</h4>
+<p>As Partes declaram, sob as penas da lei:</p>
+<p>(I) que, se pessoa jurídica, estão legalmente constituídas e representadas, com poderes suficientes para firmar este instrumento;</p>
+<p>(II) que leram, compreenderam e concordam integralmente com os termos deste Termo;</p>
+<p>(III) que sua celebração não viola qualquer contrato, estatuto, regulamento ou disposição legal a que estejam sujeitas;</p>
+<p>(IV) que negociaram livremente suas condições, estando cientes de todas as implicações legais, comerciais e operacionais decorrentes da adesão ao presente instrumento;</p>
+<p>(V) que não firmam este Termo sob coação, erro, dolo ou estado de necessidade.</p>
+<h4 id="clausula-13-9-produtos-concedidos-como-bonus">Cláusula 13.9 – Produtos concedidos como bônus</h4>
+<p>Nos casos em que a participação em evento ou programa da CAPITAL UPGRADE CAMPINAS seja concedida como bônus atrelado a outro contrato, sua vigência estará condicionada à plena vigência e ao adimplemento do referido contrato principal. Em caso de rescisão, inadimplemento, cancelamento ou encerramento antecipado do contrato principal, o direito de participação será automaticamente suspenso.</p>
+<p>13.9.1. O valor de referência eventualmente atribuído ao bônus no Contrato de Compra de Ingresso, na Proposta Comercial ou em peça de divulgação é meramente informativo, não compõe a contraprestação pecuniária nem a base de cálculo de devolução, retenção, compensação ou crédito em caso de rescisão, desistência ou não comparecimento.</p>
+<p>13.9.2. O bônus não gera direito a crédito, reembolso ou conversão em espécie na hipótese de não utilização, e sua transferência a terceiro depende de autorização prévia e expressa da CAPITAL UPGRADE CAMPINAS, observadas as regras específicas do produto.</p>
+<p>13.9.3. A não utilização do bônus, por qualquer motivo, não afeta as obrigações decorrentes do contrato principal, que permanecem integralmente exigíveis.</p>
+<p>13.9.4. Aplica-se esta cláusula, entre outras hipóteses, à participação <mark class="confirmar"><strong>[indicar quais produtos da Caup Campinas são concedidos como bônus – no original: “Summit Gestão em Negócios” e “Imersão em Negócios”]</strong></mark> concedida como bônus atrelado a outro contrato com a CAPITAL UPGRADE CAMPINAS.	</p>
+<h4 id="clausula-13-10-formalizacao-e-guarda-digital">Cláusula 13.10 – Formalização e guarda digital</h4>
+<p>Ao prosseguir com a inscrição, o PARTICIPANTE e/ou o RESPONSÁVEL FINANCEIRO/CONTRATANTE declara(m) que:</p>
+<p>(I) leu, compreendeu e aceita integralmente os termos e condições aqui estabelecidos;</p>
+<p>(II) reconhece a validade jurídica deste Termo para todos os efeitos legais;</p>
+<p>(III) autoriza expressamente a guarda digital deste documento e de seus registros eletrônicos em sistema próprio da CAPITAL UPGRADE CAMPINAS como prova válida da contratação;</p>
+<p>(IV) está ciente de que, uma vez aceito, este Termo não poderá ser anulado unilateralmente, salvo nos limites legais ou contratuais expressamente previstos.</p>
+<p>A CAPITAL UPGRADE CAMPINAS poderá, a seu critério, solicitar a ratificação deste Termo por meio de assinatura eletrônica avançada (com certificado digital) ou física, em casos específicos.</p>
+<h4 id="clausula-13-11-foro">Cláusula 13.11 – Foro</h4>
+<p>As partes elegem o Foro de Campinas/SP como único competente para dirimir dúvidas decorrentes deste Termo, com renúncia expressa a qualquer outro, por mais privilegiado que seja.</p>
+<h4 id="clausula-13-12-documentos-integrantes-deste-termo">Cláusula 13.12 – Documentos integrantes deste Termo</h4>
+<p>Integram este Termo, para todos os efeitos, complementando-o e sendo lidos em conjunto com as suas disposições:</p>
+<p>(a) a Política de Privacidade da CAPITAL UPGRADE CAMPINAS, disponível em seus canais oficiais, que detalha as operações de tratamento de dados pessoais, os prazos de retenção e os procedimentos de exercício dos direitos do titular;</p>
+<p>(b) o Guia do Participante, enviado ao PARTICIPANTE no momento do seu cadastro, no qual consta a relação nominal de patrocinadores e parceiros comerciais;</p>
+<p>(c) a Proposta Comercial e o Contrato de Compra de Ingresso, quando existentes, quanto ao produto, valores e condições de pagamento contratados.</p>
+<p>13.12.1. Em caso de conflito entre o Capítulo 8 deste Termo e a Política de Privacidade, prevalecerá o Capítulo 8.</p>
+<p>13.12.2. As alterações da Política de Privacidade e da relação de patrocinadores e parceiros observam o disposto na cláusula 8.13, com comunicação destacada ao PARTICIPANTE e faculdade de oposição a qualquer tempo.</p>
+<p>13.12.3. A CAPITAL UPGRADE CAMPINAS mantém arquivadas as versões da Política de Privacidade e do Guia do Participante, com indicação do respectivo período de vigência, aplicando-se ao PARTICIPANTE a versão vigente na data do seu cadastro, inscrição ou contratação, ressalvado o disposto na cláusula 8.13.</p>
+<h4 id="clausula-13-13-condicoes-promocionais-e-descontos-condicionados">Cláusula 13.13 – Condições promocionais e descontos condicionados</h4>
+<p>As condições promocionais concedidas na contratação – notadamente a aquisição de duas ou mais inscrições pelo valor correspondente a quantidade inferior – são outorgadas em razão da contratação conjunta e sob condição de que todas as inscrições contempladas sejam efetivamente utilizadas.</p>
+<p>13.13.1. Cancelada ou não utilizada qualquer das inscrições contempladas, por iniciativa do RESPONSÁVEL FINANCEIRO ou do PARTICIPANTE, a condição promocional decai automaticamente, e as inscrições remanescentes passam a ser regidas pelo valor de tabela unitário indicado no Contrato de Compra de Ingresso, ao qual se imputa integralmente o valor já pago.</p>
+<p>13.13.2. Não havendo saldo remanescente após a imputação prevista na cláusula anterior, nada será restituído ao RESPONSÁVEL FINANCEIRO nem por ele complementado. Havendo saldo em seu favor, sobre ele incidirão os percentuais de retenção do Capítulo 9, ou os do regime específico do produto na Parte II, conforme a data do pedido.</p>
+<p>13.13.3. Cancelada a totalidade das inscrições contempladas pela condição promocional, aplicam-se os percentuais de retenção do Capítulo 9, ou os do regime específico do produto, sobre o valor total efetivamente pago.</p>
+<p>13.13.4. Em substituição ao cancelamento, admite-se a transferência de titularidade de qualquer das inscrições contempladas, na forma da cláusula 9.4 e das regras específicas do produto, hipótese em que a condição promocional é integralmente preservada.</p>
+<p>13.13.5. As condições promocionais não são cumulativas com outros descontos, campanhas ou concessões comerciais, salvo previsão expressa e escrita da CAPITAL UPGRADE CAMPINAS.</p>
+<p>13.13.6. O valor de tabela unitário aplicável é o indicado no Contrato de Compra de Ingresso; na sua ausência, prevalece o valor vigente nos canais oficiais da CAPITAL UPGRADE CAMPINAS na data da contratação.</p>
+<h2 id="parte-ii-disposicoes-especificas-por-produto">PARTE II – DISPOSIÇÕES ESPECÍFICAS POR PRODUTO</h2>
+<p>As disposições desta Parte II complementam e, em caso de conflito, prevalecem sobre as regras gerais da Parte I, relativamente ao produto correspondente, por força do princípio da especialidade.</p>
+<h3 id="capitulo-14-ambicao-em-negocios">CAPÍTULO 14 – AMBIÇÃO EM NEGÓCIOS</h3>
+<p class="nota"><strong>PONTO PARA CONFIRMAR: </strong>Capítulo adaptado a partir do Capítulo 16 do Termo original (Programa Obsessão em Negócios), por ser o programa de maior ticket, com encontros presenciais ao longo de 12 meses. Confirmar se o Ambição em Negócios segue as mesmas regras de seleção, rescisão (aviso de 45 dias e multa de 10%/20%/30%), desconto de 50% para participante vinculado, taxa de cessão de 50% e multa de R$ 10.000,00.</p>
+<h4 id="clausula-14-1-consideracoes-preliminares">Cláusula 14.1 – Considerações preliminares</h4>
+<p>Ao efetuar o pedido de inscrição e reserva de vaga no Ambição em Negócios, o RESPONSÁVEL FINANCEIRO e o PARTICIPANTE declaram a aceitação integral das disposições deste Capítulo, em conjunto com a Parte I.</p>
+<p>Considerando que o programa Ambição em Negócios consiste em encontros presenciais ou online, acompanhamento de atividades, compartilhamento de cases e contato com executivos e gestores promovido pelas Contratadas, o objeto do presente Capítulo consiste na regulamentação da inscrição e da participação do PARTICIPANTE no programa, conforme as condições aqui previstas.</p>
+<p>Cada PARTICIPANTE receberá 1 (um) ingresso individual, com numeração própria e de uso estritamente pessoal, dada a natureza personalíssima da contratação. A transferência do ingresso a terceiros será admitida somente nos casos expressamente autorizados pelas Contratadas, conforme as disposições específicas deste Capítulo.</p>
+<h4 id="clausula-14-2-inscricoes-e-forma-de-pagamento">Cláusula 14.2 – Inscrições e forma de pagamento</h4>
+<p>(a) o procedimento de inscrição no Ambição em Negócios <mark class="confirmar"><strong>se dará por meio de duas fases de seleção: a primeira, referente ao preenchimento, pelo(s) candidato(s), de formulário específico; a segunda, correspondente a entrevista a ser realizada com um dos sócios </strong></mark>da CAPITAL UPGRADE CAMPINAS<mark class="confirmar"><strong> ou por terceiro por este indicado [confirmar se o Ambição tem processo seletivo]</strong></mark>;</p>
+<p>(b) o procedimento de inscrição poderá ser flexibilizado por decisão exclusiva das Contratadas;</p>
+<p>(c) os sócios e/ou representantes das Contratadas detêm total autonomia para aprovar ou rejeitar o(s) candidato(s), sem necessidade de justificativa, sendo esta etapa obrigatória do processo de seleção. O preenchimento do formulário ou a realização da entrevista não garante a aprovação nem o direito de participação;</p>
+<p>(d) a contraprestação pecuniária será aquela disposta no Contrato de Venda de Ingresso;</p>
+<p>(e) os valores mencionados no Contrato referem-se exclusivamente à participação no programa, não estando incluídas quaisquer despesas adicionais (transporte, alimentação, hospedagem ou outros), de responsabilidade exclusiva do PARTICIPANTE;</p>
+<p>(f) o pagamento poderá ser realizado por transferência bancária ou depósito na Conta Corrente de titularidade da LL RODRIGUES DO CARMO COMÉRCIO DE LIVROS YESHUA LTDA (CAPITAL UPGRADE CAMPINAS), CNPJ nº 29.716.403/0001-13, ou, conforme disponibilidade, por cartão de crédito ou débito, boleto bancário, em espécie, sendo o meio escolhido aquele disposto no Contrato, observada a cláusula 3.3.1.</p>
+<h4 id="clausula-14-3-encargos-moratorios-e-condicao-de-acesso">Cláusula 14.3 – Encargos moratórios e condição de acesso</h4>
+<p>O atraso no pagamento de qualquer das parcelas porventura devidas pelo PARTICIPANTE ou RESPONSÁVEL FINANCEIRO sujeita-se aos encargos moratórios da cláusula 10.1.</p>
+<p>A vaga do PARTICIPANTE somente será garantida após o pagamento integral da contraprestação, conforme o Contrato. Caso opte pelo pagamento parcelado, poderá usufruir dos benefícios enquanto cumprir com suas obrigações de pagamento; atraso superior a 5 (cinco) dias em qualquer prestação acarretará a perda do direito de exercer os benefícios previstos.</p>
+<h4 id="clausula-14-4-beneficios-do-ambicao-em-negocios">Cláusula 14.4 – Benefícios do Ambição em Negócios</h4>
+<p>(a) o PARTICIPANTE gozará do acompanhamento das Contratadas conforme cronograma divulgado e alinhado no decorrer do programa, terá acesso direto ao(s) sócio(s) e/ou à equipe de consultores selecionados por meio de grupo de WhatsApp, assim como a encontros presenciais ou não, em que serão apresentadas teoria e prática do universo empreendedor;</p>
+<p>(b) o PARTICIPANTE terá direito a <mark class="confirmar"><strong>3 (três) encontros presenciais de [●] dias cada</strong></mark>, a serem realizados no período de 12 (doze) meses, conforme cronograma divulgado;</p>
+<p>(c) os benefícios serão gozados na medida em que forem oferecidos e divulgados, respeitando a disponibilidade dos sócios e/ou da equipe de consultores das Contratadas;</p>
+<p>(d) na hipótese de o ciclo do PARTICIPANTE não ser definido no momento da contratação, este disporá de prazo de 30 (trinta) dias para manifestar, por escrito, sua escolha, devendo o ciclo ser escolhido dentre o prazo de 12 (doze) meses da data do pagamento. Caso não se manifeste, será automaticamente considerado como ciclo eleito aquele imediatamente seguinte no calendário oficial do Programa.</p>
+<h4 id="clausula-14-5-regras-de-participacao">Cláusula 14.5 – Regras de participação</h4>
+<p>O PARTICIPANTE se obrigará a:</p>
+<p>(a) zelar pela estrutura de todos os ambientes que estiverem em virtude da relação com as Contratadas;</p>
+<p>(b) cumprir com todas as regras de participação do Programa;</p>
+<p>(c) manter sigilo, nos termos do Capítulo 6;</p>
+<p>(d) não realizar gravação ou transmissão em vídeo, áudio, imagem ou por qualquer outro meio digital dos encontros, sejam eles digitais ou presenciais, sob pena de responsabilização civil, criminal e pagamento da multa prevista na Cláusula 14.13;</p>
+<p>(e) não ser desrespeitoso com os profissionais das Contratadas e empresas parceiras, palestrantes, patrocinadores, membros da equipe organizadora e outros participantes, mesmo nos períodos de intervalos.</p>
+<p>A organização das Contratadas possui o direito de solicitar que o PARTICIPANTE deixe o local imediatamente, caso não apresente comportamento adequado, pratique qualquer atividade que perturbe a realização do programa ou não siga as instruções ou orientações fornecidas.</p>
+<h4 id="clausula-14-6-obrigacoes-das-contratadas">Cláusula 14.6 – Obrigações das Contratadas</h4>
+<p>(a) coordenar e operacionalizar o Ambição em Negócios;</p>
+<p>(b) responsabilizar-se pela equipe de funcionários, bem como pelo material necessário para a realização do programa.</p>
+<h4 id="clausula-14-7-notificacoes-e-comunicacoes">Cláusula 14.7 – Notificações e comunicações</h4>
+<p>(a) notificações, anexos e outras comunicações diretamente relacionadas a este Capítulo a serem enviadas ao PARTICIPANTE deverão ser feitos por escrito e enviadas por correio eletrônico ou por mensagem direta via aplicativo de mensagens, conforme e-mail informado no Contrato;</p>
+<p>(b) não se aplicam as regras acima às informações referentes à programação, cronograma, convites e eventos referentes ao conteúdo do programa, em virtude do volume e rotatividade, as quais serão comunicadas via contato telefônico ou aplicativos de mensagens;</p>
+<p>(c) o PARTICIPANTE poderá, a qualquer tempo, alterar os dados referidos, comunicando com pelo menos 5 (cinco) dias de antecedência a equipe do Programa;</p>
+<p>(d) os e-mails enviados serão considerados lidos e entregues, automaticamente, após o prazo de 7 (sete) dias úteis contados do seu envio, desde que remetidos para o endereço informado.</p>
+<h4 id="clausula-14-8-alteracao-e-rescisao">Cláusula 14.8 – Alteração e rescisão</h4>
+<p>O presente Capítulo poderá ser alterado a qualquer tempo pelas partes mediante termo aditivo competente, assinado por ambas as partes, assim como poderá ser rescindido em comum acordo entre as partes.</p>
+<p>Poderão as Contratadas alterar a programação divulgada para o PARTICIPANTE, conceder ou limitar benefícios livremente, observando, em todo caso, a boa relação com o PARTICIPANTE e o bom desenvolvimento do programa. Poderão, ainda, alterar, sem qualquer prejuízo, a data dos encontros, devendo comunicar a nova data para o Evento nas redes sociais, por meio do e-mail do PARTICIPANTE ou por aplicativo de mensagens.</p>
+<p>A inscrição no programa Ambição em Negócios implica o comprometimento do PARTICIPANTE com o cronograma, a metodologia e os encargos financeiros assumidos, não sendo admitida desistência imotivada após o aceite deste instrumento, exceto nos termos previstos. Na hipótese de o RESPONSÁVEL FINANCEIRO e/ou PARTICIPANTE não ter pago integralmente o valor devido, permanecerá obrigado a quitar as mensalidades em aberto.</p>
+<p>Situações excepcionais e devidamente comprovadas poderão ser avaliadas pelas Contratadas, mediante solicitação formal e análise interna, não sendo garantido reembolso ou cancelamento automático.</p>
+<p>O não comparecimento do PARTICIPANTE aos encontros presenciais ou o não gozo dos benefícios previstos não gera qualquer direito ao reembolso ou abatimento do valor contratado.</p>
+<p>Na hipótese de ocorrer o cancelamento de encontro, mudança de data ou não comparecimento do PARTICIPANTE ao Programa, ainda que em virtude de caso fortuito ou força maior, as Contratadas não poderão ser responsabilizadas, em hipótese alguma, pelos custos despendidos pelo PARTICIPANTE com passagens, hospedagens, taxas de cancelamento ou quaisquer outras despesas inerentes a sua ida ao encontro.</p>
+<h4 id="clausula-14-9-rescisao-unilateral-pelas-contratadas">Cláusula 14.9 – Rescisão unilateral pelas Contratadas</h4>
+<p>O presente Capítulo poderá ser rescindido unilateralmente pelas Contratadas nas seguintes hipóteses:</p>
+<p>(I) o PARTICIPANTE não cumprir com as suas obrigações de pagamento por até 5 (cinco) dias consecutivos ou 7 (sete) dias cumulados, quando dever mais de uma parcela;</p>
+<p>(II) o PARTICIPANTE praticar condutas incompatíveis com os valores, objetivos e regras do programa, incluindo, mas não se limitando a: fraudes, atos de má-fé, quebra de sigilo, ou descumprimento deliberado das obrigações contratuais;</p>
+<p>(III) o PARTICIPANTE caluniar, difamar ou injuriar as Contratadas, relativamente aos serviços prestados e eventos realizados;</p>
+<p>(IV) o PARTICIPANTE praticar condutas que tumultuem deliberadamente os encontros, prejudiquem a condução das atividades, desrespeitem palestrantes, consultores ou demais participantes, ou atuem com intenção manifesta de constranger, sabotar ou desestabilizar o bom andamento do programa.</p>
+<p>A ocorrência da hipótese (III) também ensejará o pagamento da multa prevista na Cláusula 14.13, sem prejuízo da cobrança de danos materiais e morais a serem pleiteados nos meios judiciais cabíveis.</p>
+<p>O presente Capítulo poderá ser rescindido unilateralmente pelo PARTICIPANTE nas hipóteses de as Contratadas caluniarem, difamarem ou injuriarem o PARTICIPANTE.</p>
+<h4 id="clausula-14-10-rescisao-por-iniciativa-do-participante-e-acerto-rescis">Cláusula 14.10 – Rescisão por iniciativa do PARTICIPANTE e acerto rescisório</h4>
+<p>Caso o PARTICIPANTE ou o RESPONSÁVEL FINANCEIRO tenha interesse em rescindir o presente Capítulo antes do prazo de vigência, deverá enviar às Contratadas uma notificação por escrito, com antecedência mínima de 45 (quarenta e cinco) dias.</p>
+<p>A rescisão antecipada não isenta o PARTICIPANTE ou o RESPONSÁVEL FINANCEIRO do pagamento de valores proporcionais aos serviços já disponibilizados e de multa compensatória pela quebra do contrato.</p>
+<p>A rescisão antecipada implicará apuração de valor de acerto, composto cumulativamente pelas seguintes parcelas:</p>
+<p>(a) valor proporcional aos serviços efetivamente disponibilizados, calculado com base no número de meses transcorridos entre a data de início da vigência contratual e o término do aviso prévio de 45 (quarenta e cinco) dias, sendo o valor mensal obtido pela divisão do valor total do Contrato pela quantidade total de meses contratados. Considerar-se-á como mês completo qualquer período igual ou superior a 15 (quinze) dias;</p>
+<p>(b) multa compensatória pela rescisão antecipada, apurada mediante aplicação de percentual variável sobre o valor total do Contrato, conforme a quantidade de encontros presenciais realizados até a data da rescisão, observados os limites mínimos e máximos de 10% (dez por cento) e 30% (trinta por cento), respectivamente, conforme a tabela a seguir:</p>
+<div class="tabela"><table><thead><tr><th>Encontros presenciais realizados</th><th>Percentual da multa</th></tr></thead><tbody><tr><td>Nenhum (0)</td><td>10%</td></tr><tr><td>1 (um)</td><td>20%</td></tr><tr><td>2 (dois) ou mais</td><td>30%</td></tr></tbody></table></div>
+<p>O valor final de rescisão será obtido pela soma das parcelas previstas nas alíneas (a) e (b) acima, do qual serão deduzidos os valores efetivamente pagos pelo PARTICIPANTE ou pelo RESPONSÁVEL FINANCEIRO até a data da rescisão.</p>
+<p>Caso o resultado da operação acima seja positivo, a diferença constituirá saldo devedor, cuja quitação integral será condição indispensável para a formalização da rescisão contratual.</p>
+<p>Os valores já pagos pelo PARTICIPANTE ou pelo RESPONSÁVEL FINANCEIRO não serão restituídos, sob nenhuma hipótese, sendo considerados como adiantamento e compensação parcial do valor devido a título de rescisão.</p>
+<p>A ausência do PARTICIPANTE em qualquer um dos encontros não o isenta do pagamento nem reduz a base de cálculo da multa. Um encontro será considerado “realizado” para fins desta cláusula a partir da data em que ele ocorreu, independentemente da presença do PARTICIPANTE.</p>
+<h4 id="clausula-14-11-politica-de-desconto-por-continuidade-ou-adesao-de-part">Cláusula 14.11 – Política de desconto por continuidade ou adesão de participante vinculado</h4>
+<p>Nos casos em que um sócio ou cônjuge do PARTICIPANTE deseje ingressar no programa Ambição em Negócios, será concedido, mediante aditivo ao Contrato e aprovação prévia e expressa das Contratadas, desconto de 50% (cinquenta por cento) sobre o valor vigente do programa à época da nova contratação, desde que o novo interessado comprove vínculo com a mesma empresa ou grupo econômico, por meio de documentação válida.</p>
+<p>(a) o desconto será aplicado somente ao novo PARTICIPANTE, e não gera qualquer devolução ou abatimento ao valor já pago pelo PARTICIPANTE original;</p>
+<p>(b) a concessão do desconto não isenta o PARTICIPANTE original de suas obrigações financeiras pendentes;</p>
+<p>(c) o benefício será concedido uma única vez por empresa ou grupo econômico, não sendo cumulativo com promoções, campanhas ou outras concessões comerciais;</p>
+<p>(d) o ingresso com desconto será autorizado somente após a quitação integral de todas as obrigações anteriores por parte do PARTICIPANTE original;</p>
+<p>(e) considerando que o benefício precede da vigência do Contrato firmado com o PARTICIPANTE, a rescisão do Contrato implicará a rescisão do contrato do Participante Vinculado; adicionalmente, a cessão prevista na Cláusula 14.12 apenas poderá ocorrer caso ambos sejam cedidos e os novos membros sejam aprovados pelas Contratadas;</p>
+<p>(f) a rescisão do vínculo contratual com um participante principal (“original”) acarretará, automaticamente, a rescisão de todos os participantes a ele vinculados, independentemente de notificação prévia ou expressa. Os participantes declaram-se cientes desta condição de interdependência.</p>
+<h4 id="clausula-14-12-cessao-de-participacao-contratual">Cláusula 14.12 – Cessão de participação contratual</h4>
+<p>Considerando a natureza pessoal do ingresso, a cessão contratual a qualquer terceiro (inclusive sócio, familiar ou parceiro de negócio) será permitida exclusivamente mediante autorização prévia, expressa e escrita das Contratadas, sendo vedada a cessão parcial. A cessão, quando autorizada, deverá ser formalizada por instrumento específico, firmado entre as partes e as Contratadas, no qual constarão os termos, condições e responsabilidades aplicáveis.</p>
+<p>(a) não será autorizada a cessão em caso de inadimplemento contratual por parte do PARTICIPANTE cedente;</p>
+<p>(b) será cobrada taxa administrativa de transferência correspondente a 50% (cinquenta por cento) sobre o valor da transferência, conforme tabela vigente à época da solicitação, em favor das Contratadas. O valor da taxa deverá ser quitado previamente à efetivação da cessão, não sendo passível de desconto, compensação ou parcelamento;</p>
+<p>(c) o preço de transferência deverá observar o valor da tabela em vigor na data de transferência, observado que o PARTICIPANTE poderá conceder desconto de, no máximo, 10% (dez por cento) ao cessionário;</p>
+<p>(d) a cessão somente será autorizada se o PARTICIPANTE original estiver adimplente com todas as suas obrigações até a data do pedido;</p>
+<p>(e) em caso de cessão autorizada, o novo participante terá acesso ao Programa e seus benefícios, respeitado o cronograma vigente. Não será garantido acesso retroativo a encontros já realizados ou conteúdos disponibilizados anteriormente ao aceite da cessão;</p>
+<p>(f) em caso de cessão anterior autorizada, o novo cessionário não poderá ceder novamente sua posição contratual sem nova autorização expressa das Contratadas. Cada cessão será analisada de forma independente e individual;</p>
+<p>(g) a cessão contratual não isenta o PARTICIPANTE original das obrigações vencidas até a data da efetivação da cessão, salvo expressa anuência das Contratadas;</p>
+<p>(h) a cessão não poderá ser utilizada como meio de renovação contratual indireta ou obtenção reiterada de benefícios promocionais. As Contratadas se reservam o direito de indeferir cessões cuja finalidade aparente ou efetiva seja burlar as condições comerciais vigentes.</p>
+<h4 id="clausula-14-13-penalidades-especificas">Cláusula 14.13 – Penalidades específicas</h4>
+<p>Na hipótese de infração a qualquer cláusula deste Capítulo, a parte infratora, além de dar causa à rescisão imediata deste instrumento, também terá de pagar uma multa no valor de <mark class="confirmar"><strong>R$ 10.000,00 (dez mil reais)</strong></mark> à Parte inocente, salvo a multa específica prevista na Cláusula 14.5, alínea (d), e na Cláusula 7.3 da Parte I.</p>
+<p>O pagamento da penalidade não prejudica a cobrança de danos materiais e morais a serem pleiteados pela outra parte nos meios judiciais cabíveis.</p>
+<h4 id="clausula-14-14-vigencia">Cláusula 14.14 – Vigência</h4>
+<p>O presente Capítulo entra em vigor a partir da data do primeiro pagamento e terá vigência por 12 (doze) meses, permanecendo em vigor por igual período e assim sucessivas vezes, caso nenhuma das Partes deseje a não continuação, a qual deverá ser comunicada em até 15 (quinze) dias anteriores à data prevista para fim do prazo de vigência (“Prazo de Continuação”).</p>
+<p>Inobstante a data-fim de vigência informada, o PARTICIPANTE reitera o conhecimento de que o cronograma do programa poderá ser alterado pelas Contratadas, sendo possível que alguma atividade divulgada, inicialmente, com data dentro da vigência do presente Capítulo ocorra antes ou após o mencionado prazo de vigência.</p>
+<p>Em todo caso, mesmo após o prazo de vigência, permanecem exigíveis todas as obrigações não cumpridas no curso da vigência normal do contrato, bem como as penalidades delas decorrentes.</p>
+<p>O PARTICIPANTE iniciará o Programa a partir da efetiva disponibilização dos serviços. A data informada para o ciclo terá caráter exclusivamente de planejamento interno, uma vez que os serviços já estarão acessíveis desde sua disponibilização.</p>
+<h3 id="capitulo-15-mentoria-gestao-aplicada-mga">CAPÍTULO 15 – MENTORIA GESTÃO APLICADA (MGA)</h3>
+<p class="nota"><strong>PONTO PARA CONFIRMAR: </strong>Capítulo adaptado a partir do Capítulo 18 do Termo original (Programa de Mentoria). Confirmar número e duração das sessões, local dos encontros, multa de 40% na rescisão após o início e multa geral de R$ 2.000,00.</p>
+<h4 id="clausula-15-1-consideracoes-preliminares-e-objeto">Cláusula 15.1 – Considerações preliminares e objeto</h4>
+<p>O PARTICIPANTE é aquele informado no Contrato. Ao efetuar o pedido de inscrição e reserva na Mentoria Gestão Aplicada (MGA), o PARTICIPANTE declara a aceitação integral das disposições deste Capítulo, em conjunto com a Parte I.</p>
+<p>O objeto do Contrato de Prestação de Serviços de Mentoria consiste na prestação de serviços de mentoria em gestão empresarial aplicada, o qual será realizado pelo MENTOR informado no Contrato em prol do desenvolvimento em maturidade empresarial do PARTICIPANTE.</p>
+<h4 id="clausula-15-2-forma-de-pagamento">Cláusula 15.2 – Forma de pagamento</h4>
+<p>A contraprestação pecuniária devida pelo RESPONSÁVEL FINANCEIRO às Contratadas em virtude da participação na MGA será aquela disposta no Contrato.</p>
+<h4 id="clausula-15-3-encargos-moratorios-e-condicao-de-acesso">Cláusula 15.3 – Encargos moratórios e condição de acesso</h4>
+<p>O atraso no pagamento de qualquer das parcelas porventura devidas pelo PARTICIPANTE sujeita-se aos encargos moratórios da cláusula 10.1.</p>
+<p>O PARTICIPANTE poderá usufruir dos benefícios da MGA enquanto cumprir com suas obrigações de pagamento. Contudo, caso atrase com qualquer das prestações por um período superior a 5 (cinco) dias, perderá o direito de exercer os benefícios previstos na Cláusula 15.4.</p>
+<h4 id="clausula-15-4-beneficios-da-mga">Cláusula 15.4 – Benefícios da MGA</h4>
+<p>O PARTICIPANTE, ao contratar a MGA, gozará do apoio dos Mentores que buscarão seu desenvolvimento profissional, por meio de técnicas de gestão empresarial, assim como seu desenvolvimento individual, por meio de abordagem específica.</p>
+<p>A primeira sessão será denominada “Kickoff”, na qual serão alinhadas as expectativas e as tratativas da mentoria, em data previamente acordada entre as Partes.</p>
+<p>Os encontros poderão ser online ou presenciais; em caso de encontros presenciais, a Mentoria deverá ocorrer <mark class="confirmar"><strong>na sede da CAPITAL UPGRADE CAMPINAS, em Campinas/SP [confirmar local]</strong></mark>. Adicionalmente, as Partes possuem a opção de realizar os encontros em outro local, desde que localizado <mark class="confirmar"><strong>na cidade supracitada</strong></mark> e previamente acordado entre as Partes.</p>
+<p>As datas e locais que serão especificados na reunião de Kickoff poderão ser alterados de comum acordo entre as Partes ou em caso de impossibilidade da prestação do serviço em condições habituais ou de segurança para ambas as Partes, observando-se, em todo caso, a boa relação para com o PARTICIPANTE e o bom desenvolvimento do processo de Mentoria.</p>
+<p>Deverá ser criado grupo de WhatsApp com os Mentores e o PARTICIPANTE, além das pessoas indicadas pelos Mentores, podendo ainda ser adicionado ao grupo pessoas a critério do PARTICIPANTE.</p>
+<p>Qualquer ajuste nos horários originalmente agendados deve ser notificado ao outro através do grupo de WhatsApp designado para a mentoria, com um mínimo de 24 (vinte e quatro) horas de antecedência.</p>
+<p>A documentação requerida pelos Mentores deverá ser enviada pelo PARTICIPANTE até 7 (sete) dias antes da reunião de Kickoff, a qual deverá ser analisada e discutida na reunião.</p>
+<h4 id="clausula-15-5-regras-de-participacao-na-mga">Cláusula 15.5 – Regras de participação na MGA</h4>
+<p>(a) a Mentoria consistirá em <mark class="confirmar"><strong>10 (dez) sessões individuais, sendo cada sessão com a duração de 1h30 (uma hora e meia)</strong></mark>, incluindo o Kickoff;</p>
+<p>(b) as sessões serão estritamente cronometradas e cumprirão a duração acordada; contudo, fica estabelecido que, caso haja necessidade, as sessões poderão exceder o tempo previamente estipulado em até 15 (quinze) minutos;</p>
+<p>(c) no caso em que a sessão exceda o tempo acordado, o tempo da sessão subsequente poderá ser reduzido para acomodar o excedente, ou o valor do tempo adicional será faturado conforme o valor da hora excedida;</p>
+<p>(d) as Partes acordam que as sessões deverão ser concluídas dentro de um período máximo de 12 (doze) meses a partir da data do Kickoff;</p>
+<p>(e) as sessões deverão ter intervalo mínimo de 20 (vinte) dias entre uma e outra.</p>
+<p>O PARTICIPANTE deverá manter sigilo nos termos do Capítulo 6.</p>
+<p>As Contratadas não poderão revelar as informações tratadas, conhecidas ou repassadas, cujo conhecimento esteja ligado com as atividades desenvolvidas pelo PARTICIPANTE, salvo se houver consentimento expresso do PARTICIPANTE ou se tais informações existirem livremente, previamente à formação deste Contrato, sendo do conhecimento do público ou inerentes ao mercado, ou tipo de negócio, ou à atividade das partes. Também não poderão utilizá-las em proveito próprio, podendo, entretanto, fazê-lo para exclusivo uso em serviço nas atividades que lhe foram confiadas.</p>
+<p>Fica expressamente proibido realizar a gravação ou a transmissão em vídeo, áudio, imagem ou por qualquer outro meio digital dos encontros, sejam eles digitais ou presenciais, salvo com autorização expressa das Partes, sob pena de responsabilização civil, criminal e pagamento da multa prevista na Cláusula 15.8.</p>
+<p>É vedado ao PARTICIPANTE ser desrespeitoso com os profissionais das Contratadas, ou palestrantes, patrocinadores e membros da equipe organizadora.</p>
+<p>As fórmulas, planilhas, metodologias, ferramentas e formas de apresentação de dados utilizadas na MGA, assim como todos os materiais entregues ao PARTICIPANTE, são de propriedade exclusiva da CAPITAL UPGRADE CAMPINAS.</p>
+<p>É estritamente proibida a divulgação por qualquer meio que não seja voltado para a disseminação interna, assim como a comercialização das fórmulas, materiais, apostilas, planilhas, áudios, vídeos, metodologias, ferramentas e formas de apresentação de dados utilizadas na MGA sem a expressa autorização das Contratadas, sob pena de multa de R$ 15.000,00 (quinze mil reais) por cada um dos itens comercializados, sem prejuízo da cobrança de danos materiais e morais a serem pleiteados nos meios judiciais cabíveis.</p>
+<h4 id="clausula-15-6-obrigacoes-das-contratadas">Cláusula 15.6 – Obrigações das Contratadas</h4>
+<p>(a) responsabilizar-se pela equipe de funcionários, bem como pelo material necessário para a realização da MGA;</p>
+<p>(b) prestar as informações e os esclarecimentos pertinentes à MGA, que venham a ser solicitados pelo PARTICIPANTE, conforme disponibilidade das Contratadas, dos seus sócios, parceiros, funcionários e consultores.</p>
+<h4 id="clausula-15-7-extincao-e-alteracoes">Cláusula 15.7 – Extinção e alterações</h4>
+<p>O presente Capítulo poderá ser rescindido unilateralmente, sem aviso prévio e sem qualquer ônus por parte das Contratadas, nas hipóteses de:</p>
+<p>(i) o PARTICIPANTE caluniar, difamar ou injuriar publicamente o Mentor ou as Contratadas;</p>
+<p>(ii) o PARTICIPANTE infringir o presente Capítulo, seja por não cumprir, injustificadamente, com suas obrigações ou realizar conduta que esteja proibida neste documento.</p>
+<p>A ocorrência do disposto no inciso (i) também ensejará o pagamento da multa prevista na Cláusula 15.8, a ser paga às Contratadas, sem prejuízo da cobrança de danos materiais e morais a serem pleiteados nos meios judiciais cabíveis.</p>
+<p>O presente Capítulo poderá ser rescindido por parte do PARTICIPANTE quando ocorrer o não cumprimento ou cumprimento irregular deste instrumento, salvo se previamente acordado entre as partes ou devido à flexibilidade prevista neste instrumento.</p>
+<p>O PARTICIPANTE poderá requerer a devolução integral dos valores se a requisição da rescisão for realizada em até 7 (sete) dias após a data da contratação da Mentoria e ainda que não tenha acontecido o “Kickoff”.</p>
+<p>Não será possível a requisição da rescisão pelo PARTICIPANTE após o início dos encontros da MGA, salvo se ocorrer conforme autorizado neste contrato, e condicionado ao pagamento de multa de <mark class="confirmar"><strong>40% (quarenta por cento)</strong></mark> do valor integral do Contrato, sem prejuízo do pagamento de eventuais parcelas em aberto.</p>
+<p>A rescisão antecipada não isenta o PARTICIPANTE ou o RESPONSÁVEL FINANCEIRO do pagamento de valores proporcionais aos serviços já disponibilizados e de multa compensatória pela quebra do contrato.</p>
+<p>O requerimento da rescisão deverá ser feito expressamente pela pessoa que realizou a compra da MGA, por meio do e-mail financeirocampinas@capitalupgrade.com.br com todas as informações acerca da compra.</p>
+<p>A falta do PARTICIPANTE nos encontros da MGA não lhe dá direito a qualquer restituição dos valores pagos. Na hipótese de o PARTICIPANTE não ter pago integralmente o valor devido por ele próprio, permanecerá obrigado a quitar as parcelas em aberto e a observar as condições de mora e de inadimplemento previstas neste Termo.</p>
+<p>O presente Capítulo poderá ser rescindido pelas Contratadas mediante aviso prévio de 30 (trinta) dias a ser dado pelo Mentor ao PARTICIPANTE.</p>
+<p>O presente Capítulo poderá ser rescindido pelas Partes na hipótese da ocorrência de caso fortuito ou força maior regularmente comprovados, impeditivos da execução do Contrato.</p>
+<h4 id="clausula-15-8-penalidades-especificas">Cláusula 15.8 – Penalidades específicas</h4>
+<p>Na hipótese de infração das demais cláusulas deste Capítulo, com exceção à multa prevista na Cláusula 15.5 (gravação não autorizada), a parte infratora, além de dar causa à rescisão imediata deste instrumento, também terá de pagar uma multa no valor de <mark class="confirmar"><strong>R$ 2.000,00 (dois mil reais)</strong></mark> à Parte inocente.</p>
+<p>O pagamento da penalidade não prejudica a cobrança de danos materiais e morais a serem pleiteados pela outra parte nos meios judiciais cabíveis.</p>
+<h4 id="clausula-15-9-vigencia">Cláusula 15.9 – Vigência</h4>
+<p>O presente Capítulo vigorará desde o momento da inscrição do PARTICIPANTE, qual seja o pagamento da primeira parcela, na MGA, até o momento de finalização desta; contudo, permanecem exigíveis todas as obrigações não cumpridas no curso da vigência normal do contrato, bem como as penalidades delas decorrentes.</p>
+<h3 id="capitulo-16-cursos-de-imersao-gestao-inteligente-gi-e-gestao-do-cresci">CAPÍTULO 16 – CURSOS DE IMERSÃO GESTÃO INTELIGENTE (GI) E GESTÃO DO CRESCIMENTO (GC)</h3>
+<p class="nota"><strong>PONTO PARA CONFIRMAR: </strong>Capítulo adaptado a partir do Capítulo 14 do Termo original (Imersão – Mentoria em Negócios: 3 dias, mais de 30 horas e visitas técnicas). Confirmar a duração, a carga horária, o local e o foco de conteúdo de cada curso, e se há visitas técnicas.</p>
+<h4 id="clausula-16-1-objeto-e-beneficios">Cláusula 16.1 – Objeto e benefícios</h4>
+<p>A participação nos Cursos de Imersão Gestão Inteligente (GI) ou Gestão do Crescimento (GC), conforme o curso adquirido, confere ao PARTICIPANTE o direito de acesso a <mark class="confirmar"><strong>2 (dois) dias de evento, com [●] horas de conteúdo prático</strong></mark>, selecionado pela equipe da CAPITAL UPGRADE CAMPINAS.</p>
+<p>O curso Gestão Inteligente (GI) tem foco <mark class="confirmar"><strong>[descrever – ex.: fundamentos de gestão empresarial: cultura organizacional, liderança, gestão financeira e comercial]</strong></mark>. O curso Gestão do Crescimento (GC) tem foco <mark class="confirmar"><strong>[descrever – ex.: expansão, estrutura para escala e resultados]</strong></mark>. Os cursos podem ocorrer presencialmente <mark class="confirmar"><strong>em Campinas/SP</strong></mark> ou online, conforme informado previamente na oferta do produto. O conteúdo é conduzido por especialistas da CAPITAL UPGRADE CAMPINAS, com a participação de mentores e empresários convidados. São oferecidos experiências práticas, ferramentas exclusivas, dinâmicas de mentoria e networking com grupos restritos de participantes.</p>
+<p>Todos os materiais didáticos, ferramentas, planilhas, apostilas e metodologias observam o regime de propriedade intelectual do Capítulo 7.</p>
+<h4 id="clausula-16-2-aquisicao-vigencia-e-condicao-de-acesso">Cláusula 16.2 – Aquisição, vigência e condição de acesso</h4>
+<p>(a) o ingresso é válido para utilização em uma turma no prazo de 12 (doze) meses a contar da data da compra, sujeito à disponibilidade, em caso de alteração do evento pelo PARTICIPANTE;</p>
+<p>(b) caso o PARTICIPANTE não escolha sua turma em até 30 (trinta) dias da compra, será alocado na próxima edição com vagas disponíveis;</p>
+<h4 id="clausula-16-3-cancelamento-e-reembolso">Cláusula 16.3 – Cancelamento e reembolso</h4>
+<p>(a) a solicitação formal deve ser feita pelo e-mail financeirocampinas@capitalupgrade.com.br, observados os prazos e percentuais de retenção previstos no Capítulo 9;</p>
+<p>(b) o valor remanescente, se houver, será disponibilizado no prazo de 30 (trinta) dias úteis após a indicação da conta para depósito/transferência ou após a data da requisição, a critério da CAPITAL UPGRADE CAMPINAS;</p>
+<p>(c) o RESPONSÁVEL FINANCEIRO e/ou o PARTICIPANTE permanecerão obrigados a quitar as parcelas em aberto e a observar as condições de mora e inadimplemento;</p>
+<p>(d) em caso de compra por Pacote(s), a rescisão poderá ser parcial, e os descontos/devoluções incidirão sobre os ingressos cancelados considerando o valor individual proporcional;</p>
+<p>(e) caso o PARTICIPANTE solicite o cancelamento, mas ainda não tenha escolhido a data do evento, será cobrada multa de 30% (trinta por cento) do valor total.</p>
+<h4 id="clausula-16-4-ausencia-transferencia-e-alteracao-de-turma">Cláusula 16.4 – Ausência, transferência e alteração de turma</h4>
+<p>Ausência: o não comparecimento ao evento não dá direito a reembolso ou remarcação, sendo considerado ausência a não solicitação da troca de turma ou do cancelamento.</p>
+<p>Transferência para terceiro: permitida mediante solicitação com no mínimo 15 (quinze) dias de antecedência do evento. O procedimento deve ser solicitado pelo e-mail comercialcampinas@capitalupgrade.com.br, fornecendo dados completos do participante original e do terceiro (nome, CPF, RG/CNH, celular, e-mail e endereço residencial). A transferência de inscrição transfere o direito de participar, mas as obrigações financeiras permanecem com o PARTICIPANTE ou RESPONSÁVEL FINANCEIRO original, sem qualquer restituição de valores por parte da CAPITAL UPGRADE CAMPINAS. A solicitação de transferência para ingressos de Pacotes deve ser feita pelo RESPONSÁVEL FINANCEIRO.</p>
+<p>Alteração de turma: permitida mediante solicitação com no mínimo 30 (trinta) dias de antecedência do evento, sujeita à disponibilidade. Se a solicitação de adiamento for inferior a 30 (trinta) dias do evento originalmente escolhido, não haverá direito a reembolso e/ou participação presencial em outro evento. O PARTICIPANTE somente poderá adiar sua participação para outro evento a ser realizado dentro do prazo de 12 (doze) meses a contar da data de pagamento da entrada.</p>
+<h3 id="capitulo-17-ela-lidera">CAPÍTULO 17 – ELA LIDERA</h3>
+<p class="nota"><strong>PONTO PARA CONFIRMAR: </strong>Capítulo adaptado a partir do Capítulo 19 do Termo original (Liderança e Resultado: evento de 1 dia e meio, com cancelamento pelo Capítulo 9). Confirmar o público, a duração, o formato (curso, evento ou ambos), quem conduz e o número mínimo de participantes.</p>
+<h4 id="clausula-17-1-objeto">Cláusula 17.1 – Objeto</h4>
+<p>O Ela Lidera é <mark class="confirmar"><strong>curso de desenvolvimento de liderança e gestão empresarial voltado a mulheres empresárias, executivas e líderes, com carga horária de [●]</strong></mark>, ofertado em edições periódicas (turmas).</p>
+<h4 id="clausula-17-2-beneficios">Cláusula 17.2 – Benefícios</h4>
+<p>O Ela Lidera consistirá em:</p>
+<p>(a) <mark class="confirmar"><strong>aproximadamente [●] de duração, conduzido por [sócios/consultoras da CAPITAL UPGRADE CAMPINAS]</strong></mark>, com eventual participação de convidados externos;</p>
+<p>(b) conteúdo programático voltado ao desenvolvimento da liderança e da gestão empresarial, com atividades teóricas e práticas, cuja programação detalhada será divulgada pela CAPITAL UPGRADE CAMPINAS;</p>
+<p>(c) material didático, incluindo apostilas e ferramentas desenvolvidas pela CAPITAL UPGRADE CAMPINAS;</p>
+<p>(d) certificado de participação;</p>
+<p>(e) ambiente estruturado de networking com as demais PARTICIPANTES da edição.</p>
+<p>17.2.1. As datas, os horários e o local de cada edição são os indicados no Contrato de Compra de Ingresso e/ou na comunicação de confirmação de inscrição. A CAPITAL UPGRADE CAMPINAS poderá alterá-los mediante comunicação com antecedência mínima de 10 (dez) dias, ressalvada a hipótese da cláusula 17.6.</p>
+<p>17.2.2. A programação e o conteúdo específico poderão ser ajustados pela CAPITAL UPGRADE CAMPINAS, observado o bom desenvolvimento do Evento, sem que isso represente descumprimento deste Termo.</p>
+<p>17.2.3. As obrigações assumidas pela CAPITAL UPGRADE CAMPINAS constituem obrigações de meio, e não de resultado. O Evento possui natureza educacional e de desenvolvimento, não representando garantia, promessa ou compromisso quanto a resultados, desempenho, faturamento, crescimento ou benefícios econômicos ao PARTICIPANTE, à sua empresa ou a terceiros. Não há obrigação quanto ao número, perfil, porte, faturamento ou segmento das empresas efetivamente presentes, nem quanto à celebração de negócios, parcerias ou contatos entre os PARTICIPANTES.</p>
+<p>17.2.4. A responsabilidade da CAPITAL UPGRADE CAMPINAS, a qualquer título, limita-se aos danos diretos comprovadamente por ela causados e ao valor efetivamente pago pela respectiva inscrição, ficando excluídos lucros cessantes, danos indiretos e frustração de expectativas de resultado. Não se responsabiliza por despesas de deslocamento, hospedagem e alimentação, nem por danos, furtos ou extravios de bens pessoais ocorridos no local.</p>
+<p>17.2.5. A CAPITAL UPGRADE CAMPINAS não assume a guarda, o depósito ou a custódia de bens pessoais dos PARTICIPANTES, não sendo disponibilizado guarda-volumes, cofre ou vigilância de objetos.</p>
+<h4 id="clausula-17-3-numero-minimo-de-participantes">Cláusula 17.3 – Número mínimo de participantes</h4>
+<p>O Evento será realizado se confirmado o número mínimo de PARTICIPANTES definido pela CAPITAL UPGRADE CAMPINAS para a respectiva edição, observada a capacidade máxima da turma.</p>
+<p>17.3.1. Não atingido o número mínimo, a CAPITAL UPGRADE CAMPINAS poderá cancelar a edição sem qualquer ônus.</p>
+<p>17.3.2. Nessa hipótese, o PARTICIPANTE será realocado para a edição seguinte, a realizar-se em até 60 (sessenta) dias corridos da comunicação do cancelamento, ou poderá optar por receber um crédito integral do valor pago, para utilização em qualquer edição futura do Programa.</p>
+<p>17.3.3. Havendo impossibilidade de comparecimento de um ou mais dos mentores indicados na cláusula 17.2, estes poderão ser substituídos, para a mesma data, por outro sócio ou consultor da CAPITAL UPGRADE CAMPINAS, ou o Evento poderá ser reagendado.</p>
+<h4 id="clausula-17-4-escolha-da-edicao-alteracao-e-validade-do-ingresso">Cláusula 17.4 – Escolha da edição, alteração e validade do ingresso</h4>
+<p>(a) o PARTICIPANTE ou o RESPONSÁVEL FINANCEIRO deverá indicar a edição em que pretende participar em até 30 (trinta) dias da compra; não havendo indicação, será automaticamente alocado na edição subsequente com vagas disponíveis, considerando-se essa a edição escolhida para todos os efeitos;</p>
+<p>(b) a edição escolhida poderá ser alterada uma única vez, sem custo, mediante solicitação escrita a financeirocampinas@capitalupgrade.com.br com antecedência mínima de 30 (trinta) dias do primeiro dia da edição vigente, condicionada à disponibilidade de vagas;</p>
+<p>(c) solicitações com menos de 30 (trinta) dias de antecedência, assim como a segunda solicitação e as subsequentes, sujeitam-se a taxa de remarcação de 10% (dez por cento) do valor do ingresso, a título de ressarcimento de custos operacionais já incorridos, e dependem de autorização da CAPITAL UPGRADE CAMPINAS;</p>
+<p>(d) o ingresso é válido por 12 (doze) meses da data da compra, prazo dentro do qual a participação deverá ocorrer; decorrido o prazo sem participação por motivo imputável ao PARTICIPANTE ou ao RESPONSÁVEL FINANCEIRO, o ingresso caducará de pleno direito, sem reembolso, crédito, prorrogação ou realocação, permanecendo exigíveis as parcelas em aberto;</p>
+<p>(e) a ausência do PARTICIPANTE na edição para a qual esteja alocado, bem como o comparecimento parcial, não geram reembolso, abatimento, crédito, realocação ou nova participação, considerando-se o serviço regularmente disponibilizado;</p>
+<p>(f) o cancelamento ou a remarcação por iniciativa da CAPITAL UPGRADE CAMPINAS, nas hipóteses das cláusulas 17.3 e 17.6, não consomem a faculdade da alínea (b) nem correm contra o prazo da alínea (d), que fica suspenso enquanto perdurar a impossibilidade de realização;</p>
+<p>(g) as desistências ocorridas após o início da edição não geram reembolso, abatimento, crédito ou realocação, nem afetam a regularidade da edição já iniciada.</p>
+<h4 id="clausula-17-5-regras-especificas-de-participacao">Cláusula 17.5 – Regras específicas de participação</h4>
+<p>Sem prejuízo dos deveres do Capítulo 5, o PARTICIPANTE obriga-se a comparecer pontualmente durante todo o período de realização; a utilizar de forma pessoal e intransferível o ingresso, o crachá e o cadastro de acesso ao local; a comunicar à CAPITAL UPGRADE CAMPINAS qualquer dúvida ou dificuldade de participação com antecedência mínima de 5 (cinco) dias úteis do início do Evento; a participar ativamente das discussões, exercícios e atividades em grupo; e a informar previamente eventual condição de saúde, restrição de mobilidade, necessidade de acessibilidade ou restrição alimentar relevante, comunicando de imediato à equipe qualquer situação de risco ou incidente verificado no local.</p>
+<p>17.5.1. O disposto nesta cláusula não transfere ao PARTICIPANTE a responsabilidade da CAPITAL UPGRADE CAMPINAS pela segurança e pela adequação das instalações e da organização do Evento, nem exclui os deveres que a legislação lhe impõe.</p>
+<p>17.5.2. É permitido ao PARTICIPANTE realizar anotações pessoais em caderno ou bloco, vedada a transcrição integral ou parcial do conteúdo para fins de reprodução ou divulgação.</p>
+<p>17.5.3. A CAPITAL UPGRADE CAMPINAS poderá realizar gravação profissional do Evento para fins exclusivamente internos ou para disponibilizar acesso restrito aos PARTICIPANTES inscritos, mediante plataforma com controle de acesso.</p>
+<p>17.5.4. Conduta que configure assédio moral, discriminação, intolerância, agressão verbal ou física resulta em exclusão imediata do PARTICIPANTE, sem devolução de valores e sem prejuízo das obrigações financeiras contraídas.</p>
+<p>17.5.5. A obrigação de sigilo do Capítulo 6 abrange, neste Evento, informações sobre outros PARTICIPANTES, diagnósticos e avaliações apresentados, planos de desenvolvimento de terceiros e casos e situações internas compartilhadas.</p>
+<h4 id="clausula-17-6-alteracao-caso-fortuito-e-forca-maior">Cláusula 17.6 – Alteração, caso fortuito e força maior</h4>
+<p>Na ocorrência de caso fortuito ou força maior – calamidade pública, pandemia, determinação de autoridade, restrições sanitárias, greves, falhas graves de infraestrutura ou indisponibilidade do local –, a CAPITAL UPGRADE CAMPINAS poderá, a seu critério e sem que isso configure inadimplemento, remarcar o Evento, transferi-lo para outro local ou, em caráter excepcional, realizá-lo em formato online, mantido o conteúdo essencial, hipótese em que o PARTICIPANTE será realocado para a nova data ou edição.</p>
+<p>17.6.1. As hipóteses desta cláusula não configuram descumprimento contratual e não sujeitam a CAPITAL UPGRADE CAMPINAS a multa, penalidade ou indenização.</p>
+<h4 id="clausula-17-7-cancelamento-rescisao-e-transferencia">Cláusula 17.7 – Cancelamento, rescisão e transferência</h4>
+<p>Aplicam-se integralmente os prazos e percentuais de retenção do Capítulo 9, bem como as regras de transferência de titularidade da cláusula 9.4.</p>
+<h4 id="clausula-17-8-obrigacoes-especificas-da-capital-upgrade-campinas">Cláusula 17.8 – Obrigações específicas da CAPITAL UPGRADE CAMPINAS</h4>
+<p>Sem prejuízo do Capítulo 4, a CAPITAL UPGRADE CAMPINAS obriga-se a disponibilizar local apropriado, seguro e com infraestrutura adequada – climatização, iluminação, equipamentos audiovisuais, internet e assentos – e a manter equipe de suporte disponível para questões operacionais, técnicas ou de participação durante o Evento.</p>
+<h4 id="clausula-17-9-penalidades-e-limitacao-de-responsabilidade">Cláusula 17.9 – Penalidades e limitação de responsabilidade</h4>
+<p>Aplicam-se as penalidades do Capítulo 12 e a multa da cláusula 7.3. A responsabilidade da CAPITAL UPGRADE CAMPINAS por qualquer descumprimento observa exclusivamente o limite da cláusula 17.2.4, não lhe sendo aplicável a multa do Capítulo 12.</p>
+<h4 id="clausula-17-10-protecao-de-dados-e-uso-de-imagem">Cláusula 17.10 – Proteção de dados e uso de imagem</h4>
+<p>O tratamento de dados pessoais observa integralmente o Capítulo 8, e o uso de imagem, voz e nome observa integralmente o Capítulo 7, não subsistindo, quanto a este produto, qualquer autorização de compartilhamento ou de uso de imagem em termos distintos dos ali previstos.</p>
+<h3 id="capitulo-18-deboras">CAPÍTULO 18 – <mark class="confirmar">DÉBORAS</mark></h3>
+<p class="nota"><strong>PONTO PARA CONFIRMAR: </strong>Não tenho as informações deste produto: nome oficial (no pedido aparece “Déboras&#x27;s”; nas planilhas de pós-venda aparece “Déboras”), objeto, formato, duração, número de encontros e regras próprias. Abaixo segue uma estrutura mínima para preenchimento. Enquanto não houver regras próprias, aplica-se o regime geral da Parte I, inclusive o Capítulo 9.</p>
+<h4 id="clausula-18-1-objeto">Cláusula 18.1 – Objeto</h4>
+<p>O <mark class="confirmar"><strong>[nome oficial do produto]</strong></mark> é <mark class="confirmar"><strong>[descrever: evento, curso, mentoria ou programa; público; objetivo]</strong></mark>, com carga horária de <mark class="confirmar"><strong>[●]</strong></mark>, ofertado em <mark class="confirmar"><strong>[edições periódicas (turmas) / formato contínuo]</strong></mark>.</p>
+<h4 id="clausula-18-2-beneficios">Cláusula 18.2 – Benefícios</h4>
+<p>O produto consistirá em:</p>
+<p>(a) <mark class="confirmar"><strong>[duração e formato – presencial em Campinas/SP, online ou híbrido]</strong></mark>;</p>
+<p>(b) <mark class="confirmar"><strong>[conteúdo programático]</strong></mark>;</p>
+<p>(c) <mark class="confirmar"><strong>[material didático, certificado, grupo de WhatsApp ou outros benefícios]</strong></mark>.</p>
+<p>18.2.1. Aplicam-se a este produto as cláusulas 17.2.2 a 17.2.5, quanto ao ajuste de programação, à natureza de obrigação de meio, à limitação de responsabilidade e à ausência de guarda de bens pessoais.</p>
+<h4 id="clausula-18-3-escolha-da-edicao-alteracao-e-validade-do-ingresso">Cláusula 18.3 – Escolha da edição, alteração e validade do ingresso</h4>
+<p>Aplica-se integralmente o regime da cláusula 17.4 <mark class="confirmar"><strong>[confirmar]</strong></mark>.</p>
+<h4 id="clausula-18-4-cancelamento-rescisao-e-transferencia">Cláusula 18.4 – Cancelamento, rescisão e transferência</h4>
+<p>Aplicam-se integralmente os prazos e percentuais de retenção do Capítulo 9, bem como as regras de transferência de titularidade da cláusula 9.4 <mark class="confirmar"><strong>[confirmar se há regime próprio]</strong></mark>.</p>
+<h4 id="clausula-18-5-protecao-de-dados-e-uso-de-imagem">Cláusula 18.5 – Proteção de dados e uso de imagem</h4>
+<p>O tratamento de dados pessoais observa integralmente o Capítulo 8, e o uso de imagem, voz e nome observa integralmente o Capítulo 7, não subsistindo, quanto a este produto, qualquer autorização de compartilhamento ou de uso de imagem em termos distintos dos ali previstos.</p>
+<h3 id="aceite-final">ACEITE FINAL</h3>
+<p>Este Termo deve ser lido e interpretado em conjunto: a Parte I contém as disposições gerais; a Parte II, as disposições específicas por produto. A aceitação deste Termo implica compreensão e concordância com todas as condições estabelecidas, gerais e específicas.</p>
+<p>E, por estarem assim de acordo, as Partes firmam o presente instrumento, reconhecendo sua validade e obrigatoriedade para todos os fins de direito.</p>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="rod">
+      <div>
+        <img src="https://capitalupgrade.com.br/wp-content/uploads/2026/11/brand-caup-logo-preto-1-scaled.png" alt="Capital Upgrade">
+        <div class="tag">Formação executiva</div>
+        <p>Educação executiva para empresários. Imersões, formações e mentorias que conectam experiência profissional, ferramentas de gestão e aplicação nas empresas.</p>
+      </div>
+      <div>
+        <h5>Programas</h5>
+        <a href="#capitulo-14-ambicao-em-negocios">Ambição em Negócios</a>
+        <a href="#capitulo-15-mentoria-gestao-aplicada-mga">Mentoria Gestão Aplicada (MGA)</a>
+        <a href="#capitulo-16-cursos-de-imersao-gestao-inteligente-gi-e-gestao-do-cresci">Gestão Inteligente (GI)</a>
+        <a href="#capitulo-16-cursos-de-imersao-gestao-inteligente-gi-e-gestao-do-cresci">Gestão do Crescimento (GC)</a>
+        <a href="#capitulo-17-ela-lidera">Ela Lidera</a>
+      </div>
+      <div>
+        <h5>Institucional</h5>
+        <a href="https://caupcampinas.com.br/">Capital Upgrade Campinas</a>
+        <a href="https://capitalupgrade.com.br/politica-de-privacidade/">Política de privacidade</a>
+        <a href="https://capitalupgrade.com.br/termos-de-uso/">Termos de uso</a>
+        <a href="https://wa.me/5519999817138" target="_blank" rel="noopener">Contato</a>
+      </div>
+      <div>
+        <h5>Unidade</h5>
+        <p><strong>Campinas/SP</strong></p>
+        <p>Rua Dom Francisco de Aquino Correia, 52 · Vila Nova · CEP 13.073-038</p>
+        <p>LL Rodrigues do Carmo Comércio de Livros Yeshua Ltda · CNPJ 29.716.403/0001-13</p>
+      </div>
+    </div>
+    <div class="base">
+      <span>© 2026 Capital Upgrade Campinas. Todos os direitos reservados.</span>
+      <span><a href="https://capitalupgrade.com.br/politica-de-privacidade/">Política de privacidade</a><a href="https://capitalupgrade.com.br/termos-de-uso/">Termos de uso</a><a href="#">Termos de participação</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="topo-btn" href="#" aria-label="Voltar ao topo">↑</a>
+<a class="wpp" href="https://wa.me/5519999817138" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="24" height="24" viewBox="0 0 24 24" fill="#0A0D0B"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.2 5 5 0 0 0 1.1 2.7 11.5 11.5 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg></a>
+
+</body>
+</html>
